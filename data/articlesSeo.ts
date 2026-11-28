@@ -19,6 +19,38 @@ export const articlesSeo: Record<string, ArticleSeoData> = {
 
   author: 'Istok Info Pult',
 },  
+'radnik-vojvodina-najava-surdulica': {
+  slug: 'radnik-vojvodina-najava-surdulica',
+
+  title:
+    'Radnik – Vojvodina u Surdulici: najava 17. kola Superlige | Istok Info Pult',
+
+  description:
+    'Vojvodina, druga na tabeli sa 35 bodova, u subotu 28. novembra od 14 časova gostuje Radniku na Gradskom stadionu u Surdulici u 17. kolu Superlige Srbije.',
+
+  image:
+    '/static/images/radnik-vojvodina-najava-surdulica.jpg',
+
+  publishedAt: '2026-11-27',
+
+  author: 'Istok Info Pult',
+},
+'sahrana-mitropolita-backog-irineja': {
+  slug: 'sahrana-mitropolita-backog-irineja',
+
+  title:
+    'Novi Sad: sahrana mitropolita Irineja, opelo služi patrijarh Porfirije | Istok Info Pult',
+
+  description:
+    'Mitropolit bački Irinej biće sahranjen 27. novembra 2026. u kripti Sabornog hrama u Novom Sadu. Liturgija je u 9, a opelo u 12 časova u Almaškom hramu.',
+
+  image:
+    '/static/images/mitropolit-backi-irinej-sahrana.jpg',
+
+  publishedAt: '2026-11-27',
+
+  author: 'Istok Info Pult',
+},
 'razgovori-u-istoku-006-mile-bosnic-drugi-deo': {
   slug: 'razgovori-u-istoku-006-mile-bosnic-drugi-deo',
 

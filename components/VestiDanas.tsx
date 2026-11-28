@@ -12,6 +12,37 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
   const { t, language, script } = useLanguage()
 
   const danasnjeVesti = [
+
+{
+  href: '/vesti/rusi-zrtve-ustaskih-zlocina',
+  slug: 'rusi-zrtve-ustaskih-zlocina',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 28.11.2026.'
+      : script === 'cyr'
+        ? 'Вести - 28.11.2026.'
+        : 'Vesti - 28.11.2026.',
+
+  title:
+    language === 'ru'
+      ? 'РУССКИЕ — ЖЕРТВЫ ПРЕСТУПЛЕНИЙ УСТАШЕЙ'
+      : script === 'cyr'
+        ? 'РУСИ – ЖРТВЕ УСТАШКИХ ЗЛОЧИНА'
+        : 'RUSI – ŽRTVE USTAŠKIH ZLOČINA',
+
+  excerpt:
+    language === 'ru'
+      ? 'Исторические свидетельства о страданиях русских в годы Второй мировой войны при режиме усташей Независимого государства Хорватия. В статье рассматриваются преследования русского населения, судьбы узников лагерей Ясеновац и Стара-Градишка, события на Восточном фронте, а также свидетельства о трагической судьбе русских монахинь в монастырях Фрушка-Горы.'
+      : script === 'cyr'
+        ? 'Историјска сведочења о страдању Руса током Другог светског рата под усташким режимом Независне Државе Хрватске. Текст говори о прогону руског становништва, судбинама заточеника логора Јасеновац и Стара Градишка, догађајима на Источном фронту, као и сведочењима о трагичној судбини руских монахиња у манастирима Фрушке горе.'
+        : 'Istorijska svedočenja o stradanju Rusa tokom Drugog svetskog rata pod ustaškim režimom Nezavisne Države Hrvatske. Tekst govori o progonu ruskog stanovništva, sudbinama zatočenika logora Jasenovac i Stara Gradiška, događajima na Istočnom frontu, kao i svedočenjima o tragičnoj sudbini ruskih monahinja u manastirima Fruške gore.',
+
+  image:
+    '/static/images/rusi-zrtve-ustaskih-zlocina.jpg',
+
+  date: '2026-11-28',
+},
 {
   href: '/vesti/razgovori-u-istoku-006-mile-bosnic-drugi-deo',
   slug: 'razgovori-u-istoku-006-mile-bosnic-drugi-deo',

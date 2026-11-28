@@ -3,6 +3,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Datum objavljivanja se navodi samo ako je potvrđen iz fajla članka.
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
+'rusi-zrtve-ustaskih-zlocina': {
+  slug: 'rusi-zrtve-ustaskih-zlocina',
+
+  title:
+    'Rusi – žrtve ustaških zločina | Istok Info Pult',
+
+  description:
+    'Istorijska svedočenja o stradanju Rusa pod ustaškim režimom NDH, u logorima Jasenovac i Stara Gradiška, na Istočnom frontu i u manastirima Fruške gore.',
+
+  image:
+    '/static/images/rusi-zrtve-ustaskih-zlocina.jpg',
+
+  publishedAt: '2026-11-28',
+
+  author: 'Istok Info Pult',
+},  
 'radnik-vojvodina-najava-surdulica': {
   slug: 'radnik-vojvodina-najava-surdulica',
 

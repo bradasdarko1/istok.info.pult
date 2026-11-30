@@ -3,6 +3,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Datum objavljivanja se navodi samo ako je potvrđen iz fajla članka.
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
+'patrijarh-porfirije-administrator-eparhije-backe': {
+  slug: 'patrijarh-porfirije-administrator-eparhije-backe',
+
+  title:
+    'Patrijarh Porfirije administrator Eparhije bačke: liturgije u Novom Sadu | Istok Info Pult',
+
+  description:
+    'Sa blagoslovom patrijarha Porfirija, administratora Eparhije bačke, u Sabornom hramu u Novom Sadu svakodnevno se služi Liturgija do 40-dnevnog pomena mitropolitu Irineju.',
+
+  image:
+    '/static/images/patrijarh-porfirije-administrator-eparhije-backe.jpg',
+
+  publishedAt: '2026-11-30',
+
+  author: 'Istok Info Pult',
+},
 'rusi-zrtve-ustaskih-zlocina': {
   slug: 'rusi-zrtve-ustaskih-zlocina',
 

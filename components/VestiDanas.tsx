@@ -14,6 +14,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
   const danasnjeVesti = [
 
 {
+  href: '/vesti/julija-savcenko-mvp-finala-kupa-srbije',
+  slug: 'julija-savcenko-mvp-finala-kupa-srbije',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 30.11.2026.'
+      : script === 'cyr'
+        ? 'Вести - 30.11.2026.'
+        : 'Vesti - 30.11.2026.',
+
+  title:
+    language === 'ru'
+      ? 'Юлия Савченко — самый ценный игрок финала Кубка Сербии: «Я благодарна и горжусь»'
+      : script === 'cyr'
+        ? 'Јулија Савченко најкориснија играчица финала Купа Србије: „Захвална сам и поносна“'
+        : 'Julija Savčenko najkorisnija igračica finala Kupa Srbije: „Zahvalna sam i ponosna“',
+
+  excerpt:
+    language === 'ru'
+      ? '«Войводина» обыграла «Партизан» в Футоге со счётом 24:6, а самым ценным игроком финала признана Юлия Савченко.'
+      : script === 'cyr'
+        ? 'Војводина је у Футогу победила Партизан 24:6, а за најкориснију играчицу финала изабрана је Јулија Савченко.'
+        : 'Vojvodina je u Futogu pobedila Partizan 24:6, a za najkorisniju igračicu finala izabrana je Julija Savčenko.',
+
+  image:
+    '/static/images/julija-savcenko-mvp-finala-kupa-srbije.jpg',
+
+  date: '2026-11-30',
+},
+{
   href: '/vesti/patrijarh-porfirije-administrator-eparhije-backe',
   slug: 'patrijarh-porfirije-administrator-eparhije-backe',
 

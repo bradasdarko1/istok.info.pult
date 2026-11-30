@@ -3,6 +3,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Datum objavljivanja se navodi samo ako je potvrđen iz fajla članka.
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
+'julija-savcenko-mvp-finala-kupa-srbije': {
+  slug: 'julija-savcenko-mvp-finala-kupa-srbije',
+
+  title:
+    'Julija Savčenko MVP finala Kupa Srbije u vaterpolu | Istok Info Pult',
+
+  description:
+    'Vaterpolistkinja Vojvodine Julija Savčenko proglašena je za MVP finala Kupa Srbije, u kojem je Vojvodina u Futogu pobedila Partizan 24:6 i sedmi put zaredom osvojila trofej.',
+
+  image:
+    '/static/images/julija-savcenko-mvp-finala-kupa-srbije.jpg',
+
+  publishedAt: '2026-11-30',
+
+  author: 'Istok Info Pult',
+},
 'patrijarh-porfirije-administrator-eparhije-backe': {
   slug: 'patrijarh-porfirije-administrator-eparhije-backe',
 

@@ -20,6 +20,38 @@ export const articlesSeo: Record<string, ArticleSeoData> = {
 
   author: 'Istok Info Pult',
 },
+'julija-savcenko-mvp-finala-kupa-srbije': {
+  slug: 'julija-savcenko-mvp-finala-kupa-srbije',
+
+  title:
+    'Julija Savčenko MVP finala Kupa Srbije u vaterpolu | Istok Info Pult',
+
+  description:
+    'Vaterpolistkinja Vojvodine Julija Savčenko proglašena je za MVP finala Kupa Srbije, u kojem je Vojvodina u Futogu pobedila Partizan 24:6 i sedmi put zaredom osvojila trofej.',
+
+  image:
+    '/static/images/julija-savcenko-mvp-finala-kupa-srbije.jpg',
+
+  publishedAt: '2026-11-30',
+
+  author: 'Istok Info Pult',
+},
+'patrijarh-porfirije-administrator-eparhije-backe': {
+  slug: 'patrijarh-porfirije-administrator-eparhije-backe',
+
+  title:
+    'Patrijarh Porfirije administrator Eparhije bačke: liturgije u Novom Sadu | Istok Info Pult',
+
+  description:
+    'Sa blagoslovom patrijarha Porfirija, administratora Eparhije bačke, u Sabornom hramu u Novom Sadu svakodnevno se služi Liturgija do 40-dnevnog pomena mitropolitu Irineju.',
+
+  image:
+    '/static/images/patrijarh-porfirije-administrator-eparhije-backe.jpg',
+
+  publishedAt: '2026-11-30',
+
+  author: 'Istok Info Pult',
+},
 'rusi-zrtve-ustaskih-zlocina': {
   slug: 'rusi-zrtve-ustaskih-zlocina',
 

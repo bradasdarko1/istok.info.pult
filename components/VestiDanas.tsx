@@ -43,6 +43,67 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
 
   date: '2026-11-30',
 },
+
+{
+  href: '/vesti/julija-savcenko-mvp-finala-kupa-srbije',
+  slug: 'julija-savcenko-mvp-finala-kupa-srbije',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 30.11.2026.'
+      : script === 'cyr'
+        ? 'Вести - 30.11.2026.'
+        : 'Vesti - 30.11.2026.',
+
+  title:
+    language === 'ru'
+      ? 'Юлия Савченко — самый ценный игрок финала Кубка Сербии: «Я благодарна и горжусь»'
+      : script === 'cyr'
+        ? 'Јулија Савченко најкориснија играчица финала Купа Србије: „Захвална сам и поносна“'
+        : 'Julija Savčenko najkorisnija igračica finala Kupa Srbije: „Zahvalna sam i ponosna“',
+
+  excerpt:
+    language === 'ru'
+      ? '«Войводина» обыграла «Партизан» в Футоге со счётом 24:6, а самым ценным игроком финала признана Юлия Савченко.'
+      : script === 'cyr'
+        ? 'Војводина је у Футогу победила Партизан 24:6, а за најкориснију играчицу финала изабрана је Јулија Савченко.'
+        : 'Vojvodina je u Futogu pobedila Partizan 24:6, a za najkorisniju igračicu finala izabrana je Julija Savčenko.',
+
+  image:
+    '/static/images/julija-savcenko-mvp-finala-kupa-srbije.jpg',
+
+  date: '2026-11-30',
+},
+{
+  href: '/vesti/patrijarh-porfirije-administrator-eparhije-backe',
+  slug: 'patrijarh-porfirije-administrator-eparhije-backe',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 30.11.2026.'
+      : script === 'cyr'
+        ? 'Вести - 30.11.2026.'
+        : 'Vesti - 30.11.2026.',
+
+  title:
+    language === 'ru'
+      ? 'ПАТРИАРХ ПОРФИРИЙ — АДМИНИСТРАТОР БАЧСКОЙ ЕПАРХИИ: В НОВИ-САДЕ ЕЖЕДНЕВНО СЛУЖАТ ЛИТУРГИЮ ПО МИТРОПОЛИТУ ИРИНЕЮ'
+      : script === 'cyr'
+        ? 'ПАТРИЈАРХ ПОРФИРИЈЕ АДМИНИСТРАТОР ЕПАРХИЈЕ БАЧКЕ — У НОВОМ САДУ СВАКОДНЕВНЕ ЛИТУРГИЈЕ ЗА МИТРОПОЛИТА ИРИНЕЈА'
+        : 'PATRIJARH PORFIRIJE ADMINISTRATOR EPARHIJE BAČKE — U NOVOM SADU SVAKODNEVNE LITURGIJE ZA MITROPOLITA IRINEJA',
+
+  excerpt:
+    language === 'ru'
+      ? 'Бачская епархия сообщила, что по благословению Патриарха Сербского Порфирия, администратора Бачской епархии, в кафедральном соборе Нови-Сада до сорокового дня будет ежедневно совершаться Божественная литургия по митрополиту Иринею.'
+      : script === 'cyr'
+        ? 'Епархија бачка објавила је да ће се, са благословом патријарха српског Порфирија, администратора Епархије бачке, у Саборном храму у Новом Саду свакодневно служити света Литургија до четрдесетодневног помена митрополиту Иринеју.'
+        : 'Eparhija bačka objavila je da će se, sa blagoslovom patrijarha srpskog Porfirija, administratora Eparhije bačke, u Sabornom hramu u Novom Sadu svakodnevno služiti sveta Liturgija do četrdesetodnevnog pomena mitropolitu Irineju.',
+
+  image:
+    '/static/images/patrijarh-porfirije-administrator-eparhije-backe.jpg',
+
+  date: '2026-11-30',
+},
 {
   href: '/vesti/rusi-zrtve-ustaskih-zlocina',
   slug: 'rusi-zrtve-ustaskih-zlocina',

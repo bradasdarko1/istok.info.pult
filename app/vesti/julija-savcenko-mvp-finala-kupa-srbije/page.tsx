@@ -46,7 +46,7 @@ const srLatin = {
   category: 'Vesti',
   title: 'Julija Savčenko najkorisnija igračica finala Kupa Srbije: „Zahvalna sam i ponosna“',
   date: 'Objavljeno: 30. novembar 2026.',
-  imageAlt: 'AI ilustracija: vaterpolo lopta i pehar pored bazena',
+  imageAlt: 'AI ilustracija: vaterpolistkinja sa loptom u bazenu, pored pehara i MVP statuete',
   lead: 'Vaterpolistkinja Vojvodine Julija Savčenko proglašena je za najkorisniju igračicu (MVP) finala Kupa Srbije, u kojem su Novosađanke u subotu, 28. novembra, na bazenu u Futogu savladale Partizan rezultatom 24:6, piše novosadski Dnevnik.',
   paragraphs: [
     'Vojvodina je finale rešila već u prvom poluvremenu. Posle prve četvrtine bilo je 4:1, a u drugoj su Novosađanke postigle osam golova bez primljenog i na odmor otišle sa 12:1. Utakmica je završena rezultatom 24:6 (4:1, 8:0, 6:3, 6:2).',
@@ -65,7 +65,7 @@ const ruText = {
   category: 'Новости',
   title: 'Юлия Савченко — самый ценный игрок финала Кубка Сербии: «Я благодарна и горжусь»',
   date: 'Опубликовано: 30 ноября 2026 г.',
-  imageAlt: 'ИИ-иллюстрация: мяч для водного поло и кубок у бассейна',
+  imageAlt: 'ИИ-иллюстрация: ватерполистка с мячом в бассейне рядом с кубком и статуэткой MVP',
   lead: 'Ватерполистка «Войводины» Юлия Савченко признана самым ценным игроком (MVP) финала Кубка Сербии, в котором новосадки в субботу, 28 ноября, в бассейне в Футоге обыграли «Партизан» со счётом 24:6, сообщает новосадская газета «Дневник».',
   paragraphs: [
     '«Войводина» решила исход финала уже в первой половине. После первой четверти счёт был 4:1, во второй новосадки забили восемь мячей, не пропустив ни одного, и ушли на перерыв при счёте 12:1. Матч завершился со счётом 24:6 (4:1, 8:0, 6:3, 6:2).',
@@ -95,7 +95,7 @@ export default function JulijaSavcenkoMvpFinalaKupaSrbijePage() {
             paragraphs: srLatin.paragraphs.map(latinToCyrillic),
             highlight1: latinToCyrillic(srLatin.highlight1),
             highlight2: latinToCyrillic(srLatin.highlight2),
-            imageAlt: 'AI илустрација: ватерполо лопта и пехар поред базена',
+            imageAlt: 'AI илустрација: ватерполисткиња са лоптом у базену, поред пехара и МВП статуете',
           }
         : srLatin
 

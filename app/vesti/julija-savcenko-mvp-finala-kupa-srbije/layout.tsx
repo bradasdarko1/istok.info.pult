@@ -76,7 +76,7 @@ export const metadata: Metadata = {
         url: IMAGE_URL,
         width: 1600,
         height: 900,
-        alt: 'AI ilustracija: vaterpolo lopta i pehar pored bazena',
+        alt: 'AI ilustracija: vaterpolistkinja sa loptom u bazenu, pored pehara i MVP statuete',
       },
     ],
   },

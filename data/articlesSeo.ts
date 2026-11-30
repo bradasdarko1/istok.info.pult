@@ -3,6 +3,23 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Datum objavljivanja se navodi samo ako je potvrđen iz fajla članka.
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
+
+'razgovori-u-istoku-006-mile-bosnic-treci-deo': {
+  slug: 'razgovori-u-istoku-006-mile-bosnic-treci-deo',
+
+  title:
+    'Mile Bosnić: Logori, stratišta i genocid nad Srbima u NDH | Razgovori u Istoku 006 – treći deo',
+
+  description:
+    'U trećem i završnom delu razgovora sa Miletom Bosnićem govorimo o genocidu nad Srbima u NDH, logorima Jadovno i Jasenovac, logorima za decu, nasilnom pokatoličavanju, Rezoluciji o genocidu i izgradnji memorijalnog centra.',
+
+  image:
+    '/static/images/mile-bosnic-treci-deo.jpg',
+
+  publishedAt: '2026-11-30',
+
+  author: 'Istok Info Pult',
+},
 'julija-savcenko-mvp-finala-kupa-srbije': {
   slug: 'julija-savcenko-mvp-finala-kupa-srbije',
 

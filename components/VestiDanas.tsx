@@ -14,6 +14,37 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
   const danasnjeVesti = [
 
 {
+  href: '/vesti/razgovori-u-istoku-006-mile-bosnic-treci-deo',
+  slug: 'razgovori-u-istoku-006-mile-bosnic-treci-deo',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 30.11.2026.'
+      : script === 'cyr'
+        ? 'Вести - 30.11.2026.'
+        : 'Vesti - 30.11.2026.',
+
+  title:
+    language === 'ru'
+      ? 'РАЗГОВОРЫ В «ИСТОКЕ» 006 — МИЛЕ БОСНИЧ: ЛАГЕРЯ, МЕСТА МАССОВЫХ КАЗНЕЙ И ГЕНОЦИД СЕРБОВ В НГХ (ТРЕТЬЯ ЧАСТЬ)'
+      : script === 'cyr'
+        ? 'РАЗГОВОРИ У ИСТОКУ 006 — МИЛЕ БОСНИЋ: ЛОГОРИ, СТРАТИШТА И ГЕНОЦИД НАД СРБИМА У НДХ (ТРЕЋИ ДЕО)'
+        : 'RAZGOVORI U ISTOKU 006 — MILE BOSNIĆ: LOGORI, STRATIŠTA I GENOCID NAD SRBIMA U NDH (TREĆI DEO)',
+
+  excerpt:
+    language === 'ru'
+      ? 'В третьей и заключительной части беседы в «Истоке» Миле Боснич подробно рассказывает о системе лагерей, местах массовых казней и геноциде сербского народа в Независимом государстве Хорватия (НГХ). Особое внимание уделяется лагерям Ядовно и Ясеновац, детским лагерям в Сисаке, Ястребарско и Горня-Риеке, насильственному обращению в католицизм, а также необходимости принятия резолюции о геноциде и создания мемориального центра.'
+      : script === 'cyr'
+        ? 'У трећем и завршном делу разговора у Истоку, Миле Боснић детаљно говори о системима логора, стратиштима и геноциду над српским народом у Независној Држави Хрватској (НДХ). Посебна пажња посвећена је логорима Јадовно и Јасеновац, логорима за децу у Сиску, Јастребарском и Горњој Ријеци, насилном покатоличавању, као и неопходности доношења Резолуције о геноциду и изградње меморијалног центра.'
+        : 'U trećem i završnom delu razgovora u Istoku, Mile Bosnić detaljno govori o sistemima logora, stratištima i genocidu nad srpskim narodom u Nezavisnoj Državi Hrvatskoj (NDH). Posebna pažnja posvećena je logorima Jadovno i Jasenovac, logorima za decu u Sisku, Jastrebarskom i Gornjoj Rijeci, nasilnom pokatoličavanju, kao i neophodnosti donošenja Rezolucije o genocidu i izgradnje memorijalnog centra.',
+
+  image:
+    '/static/images/mile-bosnic-treci-deo.jpg',
+
+  date: '2026-11-30',
+},
+
+{
   href: '/vesti/julija-savcenko-mvp-finala-kupa-srbije',
   slug: 'julija-savcenko-mvp-finala-kupa-srbije',
 

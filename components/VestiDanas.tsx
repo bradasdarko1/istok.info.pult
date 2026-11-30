@@ -14,6 +14,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
   const danasnjeVesti = [
 
 {
+  href: '/vesti/patrijarh-porfirije-administrator-eparhije-backe',
+  slug: 'patrijarh-porfirije-administrator-eparhije-backe',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 30.11.2026.'
+      : script === 'cyr'
+        ? 'Вести - 30.11.2026.'
+        : 'Vesti - 30.11.2026.',
+
+  title:
+    language === 'ru'
+      ? 'ПАТРИАРХ ПОРФИРИЙ — АДМИНИСТРАТОР БАЧСКОЙ ЕПАРХИИ: В НОВИ-САДЕ ЕЖЕДНЕВНО СЛУЖАТ ЛИТУРГИЮ ПО МИТРОПОЛИТУ ИРИНЕЮ'
+      : script === 'cyr'
+        ? 'ПАТРИЈАРХ ПОРФИРИЈЕ АДМИНИСТРАТОР ЕПАРХИЈЕ БАЧКЕ — У НОВОМ САДУ СВАКОДНЕВНЕ ЛИТУРГИЈЕ ЗА МИТРОПОЛИТА ИРИНЕЈА'
+        : 'PATRIJARH PORFIRIJE ADMINISTRATOR EPARHIJE BAČKE — U NOVOM SADU SVAKODNEVNE LITURGIJE ZA MITROPOLITA IRINEJA',
+
+  excerpt:
+    language === 'ru'
+      ? 'Бачская епархия сообщила, что по благословению Патриарха Сербского Порфирия, администратора Бачской епархии, в кафедральном соборе Нови-Сада до сорокового дня будет ежедневно совершаться Божественная литургия по митрополиту Иринею.'
+      : script === 'cyr'
+        ? 'Епархија бачка објавила је да ће се, са благословом патријарха српског Порфирија, администратора Епархије бачке, у Саборном храму у Новом Саду свакодневно служити света Литургија до четрдесетодневног помена митрополиту Иринеју.'
+        : 'Eparhija bačka objavila je da će se, sa blagoslovom patrijarha srpskog Porfirija, administratora Eparhije bačke, u Sabornom hramu u Novom Sadu svakodnevno služiti sveta Liturgija do četrdesetodnevnog pomena mitropolitu Irineju.',
+
+  image:
+    '/static/images/patrijarh-porfirije-administrator-eparhije-backe.jpg',
+
+  date: '2026-11-30',
+},
+{
   href: '/vesti/rusi-zrtve-ustaskih-zlocina',
   slug: 'rusi-zrtve-ustaskih-zlocina',
 

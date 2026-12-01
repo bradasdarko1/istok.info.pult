@@ -12,7 +12,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
   const { t, language, script } = useLanguage()
 
   const danasnjeVesti = [
+{
+  href: '/vesti/istok-info-pult-pokrenuo-muzej-genocida',
+  slug: 'istok-info-pult-pokrenuo-muzej-genocida',
 
+  category:
+    language === 'ru'
+      ? 'Новости - 01.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 01.12.2026.'
+        : 'Vesti - 01.12.2026.',
+
+  title:
+    language === 'ru'
+      ? 'ЧТОБЫ ПРАВДА НЕ БЫЛА ЗАБЫТА — ISTOK INFO PULT ЗАПУСТИЛ ЦИФРОВОЙ МУЗЕЙ ГЕНОЦИДА'
+      : script === 'cyr'
+        ? 'ДА ИСТИНА НЕ БУДЕ ЗАБОРАВЉЕНА – ИСТОК ИНФО ПУЛТ ПОКРЕНУО ДИГИТАЛНИ МУЗЕЈ ГЕНОЦИДА'
+        : 'DA ISTINA NE BUDE ZABORAVLJENA – ISTOK INFO PULT POKRENUO DIGITALNI MUZEJ GENOCIDA',
+
+  excerpt:
+    language === 'ru'
+      ? 'Команда Istok Info Pult запустила новый интернет-сайт genocidmuzej.com, посвящённый сохранению исторической правды, документированию геноцида сербского народа в Независимом государстве Хорватия (НГХ) и сохранению памяти о невинных жертвах. Мы призываем всех, кто располагает историческими фотографиями, документами, письмами и семейными свидетельствами, внести свой вклад в сохранение исторической памяти для будущих поколений.'
+      : script === 'cyr'
+        ? 'Тим Исток Инфо Пулта покренуо је нови интернет сајт genocidmuzej.com, посвећен очувању историјске истине, документовању геноцида над српским народом у Независној Држави Хрватској (НДХ) и чувању сећања на невине жртве. Позивамо све који поседују историјске фотографије, документе, писма и породична сведочења да допринесу очувању историјског памћења за будуће генерације.'
+        : 'Tim Istok Info Pulta pokrenuo je novi internet sajt genocidmuzej.com, posvećen očuvanju istorijske istine, dokumentovanju genocida nad srpskim narodom u Nezavisnoj Državi Hrvatskoj (NDH) i čuvanju sećanja na nevine žrtve. Pozivamo sve koji poseduju istorijske fotografije, dokumente, pisma i porodična svedočenja da doprinesu očuvanju istorijskog pamćenja za buduće generacije.',
+
+  image:
+    '/static/images/istok-info-pult-muzej-genocida.jpg',
+
+  date: '2026-12-01',
+},
 {
   href: '/vesti/razgovori-u-istoku-006-mile-bosnic-treci-deo',
   slug: 'razgovori-u-istoku-006-mile-bosnic-treci-deo',

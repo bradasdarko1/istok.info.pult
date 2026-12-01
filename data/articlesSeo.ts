@@ -3,7 +3,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Datum objavljivanja se navodi samo ako je potvrđen iz fajla članka.
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
+'istok-info-pult-pokrenuo-muzej-genocida': {
+  slug: 'istok-info-pult-pokrenuo-muzej-genocida',
 
+  title:
+    'Da istina ne bude zaboravljena – Istok Info Pult pokrenuo digitalni Muzej genocida | Istok Info Pult',
+
+  description:
+    'Tim Istok Info Pulta pokrenuo je sajt genocidmuzej.com, posvećen očuvanju istorijske istine, dokumentovanju genocida nad Srbima u NDH i kulturi sećanja. Pozivamo građane da dostave istorijske fotografije, dokumente i svedočenja i doprinesu očuvanju istorijskog pamćenja za buduće generacije.',
+
+  image:
+    '/static/images/istok-info-pult-muzej-genocida.jpg',
+
+  publishedAt: '2026-12-01',
+
+  author: 'Istok Info Pult',
+},
 'razgovori-u-istoku-006-mile-bosnic-treci-deo': {
   slug: 'razgovori-u-istoku-006-mile-bosnic-treci-deo',
 

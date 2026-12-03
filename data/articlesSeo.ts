@@ -3,6 +3,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Datum objavljivanja se navodi samo ako je potvrđen iz fajla članka.
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
+'jedan-pogled-iz-srpske-na-predsednicke-izbore-u-srbiji': {
+  slug: 'jedan-pogled-iz-srpske-na-predsednicke-izbore-u-srbiji',
+
+  title:
+    'Jedan pogled iz Srpske na predsedničke izbore u Srbiji | Istok Info Pult',
+
+  description:
+    'Politička analiza iz Republike Srpske o predstojećim predsedničkim izborima u Srbiji, mogućoj izbornoj strategiji SNS-a i Aleksandra Vučića, kandidaturi akademika Radomira Saičića, odnosu Srpske pravoslavne crkve i buduće vlasti, kao i značaju očuvanja državne stabilnosti i nacionalnog jedinstva.',
+
+  image:
+    '/static/images/jedan-pogled-iz-srpske-na-predsednicke-izbore-u-srbiji.jpg',
+
+  publishedAt: '2026-12-03',
+
+  author: 'Istok Info Pult',
+},
 'istok-info-pult-pokrenuo-muzej-genocida': {
   slug: 'istok-info-pult-pokrenuo-muzej-genocida',
 

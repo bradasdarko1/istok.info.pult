@@ -12,6 +12,37 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
   const { t, language, script } = useLanguage()
 
   const danasnjeVesti = [
+
+{
+  href: '/vesti/jedan-pogled-iz-srpske-na-predsednicke-izbore-u-srbiji',
+  slug: 'jedan-pogled-iz-srpske-na-predsednicke-izbore-u-srbiji',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 03.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 03.12.2026.'
+        : 'Vesti - 03.12.2026.',
+
+  title:
+    language === 'ru'
+      ? 'ВЗГЛЯД ИЗ РЕСПУБЛИКИ СЕРБСКОЙ НА ПРЕЗИДЕНТСКИЕ ВЫБОРЫ В СЕРБИИ'
+      : script === 'cyr'
+        ? 'ЈЕДАН ПОГЛЕД ИЗ СРПСКЕ НА ПРЕДСЕДНИЧКЕ ИЗБОРЕ У СРБИЈИ'
+        : 'JEDAN POGLED IZ SRPSKE NA PREDSEDNIČKE IZBORE U SRBIJI',
+
+  excerpt:
+    language === 'ru'
+      ? 'Предстоящие президентские выборы в Сербии вновь могут пройти в атмосфере референдума. В авторском аналитическом материале рассматриваются возможная предвыборная стратегия Сербской прогрессивной партии и Александра Вучича, перспективы Радомира Саичича, отношения Сербской православной церкви с будущей властью, а также значение государственной стабильности и национального единства.'
+      : script === 'cyr'
+        ? 'Предстојећи председнички избори у Србији поново би могли протећи у референдумској атмосфери. У ауторској политичкој анализи разматрају се могућа изборна стратегија СНС-а и Александра Вучића, изгледи Радомира Саичића, однос Српске православне цркве и будуће власти, као и значај очувања државне стабилности и националног јединства.'
+        : 'Predstojeći predsednički izbori u Srbiji ponovo bi mogli proteći u referendumskoj atmosferi. U autorskoj političkoj analizi razmatraju se moguća izborna strategija SNS-a i Aleksandra Vučića, izgledi Radomira Saičića, odnos Srpske pravoslavne crkve i buduće vlasti, kao i značaj očuvanja državne stabilnosti i nacionalnog jedinstva.',
+
+  image:
+    '/static/images/jedan-pogled-iz-srpske-na-predsednicke-izbore-u-srbiji.jpg',
+
+  date: '2026-12-03',
+},
 {
   href: '/vesti/istok-info-pult-pokrenuo-muzej-genocida',
   slug: 'istok-info-pult-pokrenuo-muzej-genocida',

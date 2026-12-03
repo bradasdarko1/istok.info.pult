@@ -12,7 +12,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
   const { t, language, script } = useLanguage()
 
   const danasnjeVesti = [
+{
+  href: '/vesti/os-pale-za-vrsnjake-na-kosovu-i-metohiji',
+  slug: 'os-pale-za-vrsnjake-na-kosovu-i-metohiji',
 
+  category:
+    language === 'ru'
+      ? 'Новости - 03.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 03.12.2026.'
+        : 'Vesti - 03.12.2026.',
+
+  title:
+    language === 'ru'
+      ? 'ШКОЛЬНИКИ ИЗ ПАЛЕ — СВОИМ СВЕРСТНИКАМ В КОСОВО И МЕТОХИИ: СОБРАНО ОКОЛО 11 500 МАРОК'
+      : script === 'cyr'
+        ? 'ЂАЦИ СА ПАЛА ЗА ВРШЊАКЕ НА КОСОВУ И МЕТОХИЈИ: ПРИКУПЉЕНО ОКО 11.500 МАРАКА'
+        : 'ĐACI SA PALA ZA VRŠNJAKE NA KOSOVU I METOHIJI: PRIKUPLJENO OKO 11.500 MARAKA',
+
+  excerpt:
+    language === 'ru'
+      ? 'Около 950 учащихся основной школы «Пале» и их учителя собрали около 11 500 конвертируемых марок для сербских детей в Косово и Метохии. По данным РТРС и агентства «Срна», это крупнейшее пожертвование от одной школы в рамках нынешней благотворительной акции «Порадуем сверстников в Косово и Метохии», которую поддержали 70 школ Республики Сербской.'
+      : script === 'cyr'
+        ? 'Око 950 ученика Основне школе „Пале“ и њихови наставници прикупили су око 11.500 конвертибилних марака за српску децу на Косову и Метохији. Према наводима РТРС-а и Срне, реч је о највећој појединачној донацији једне школе у досадашњем току хуманитарне акције „Обрадујмо вршњаке на Косову и Метохији“, коју је подржало 70 школа из Републике Српске.'
+        : 'Oko 950 učenika Osnovne škole „Pale“ i njihovi nastavnici prikupili su oko 11.500 konvertibilnih maraka za srpsku decu na Kosovu i Metohiji. Prema navodima RTRS-a i Srne, reč je o najvećoj pojedinačnoj donaciji jedne škole u dosadašnjem toku humanitarne akcije „Obradujmo vršnjake na Kosovu i Metohiji“, koju je podržalo 70 škola iz Republike Srpske.',
+
+  image:
+    '/static/images/os-pale-za-vrsnjake-na-kosovu-i-metohiji.jpg',
+
+  date: '2026-12-03',
+},
 {
   href: '/vesti/jedan-pogled-iz-srpske-na-predsednicke-izbore-u-srbiji',
   slug: 'jedan-pogled-iz-srpske-na-predsednicke-izbore-u-srbiji',

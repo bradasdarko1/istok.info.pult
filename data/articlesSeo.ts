@@ -3,6 +3,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Datum objavljivanja se navodi samo ako je potvrđen iz fajla članka.
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
+'os-pale-za-vrsnjake-na-kosovu-i-metohiji': {
+  slug: 'os-pale-za-vrsnjake-na-kosovu-i-metohiji',
+
+  title:
+    'Đaci sa Pala za vršnjake na Kosovu i Metohiji: prikupljeno oko 11.500 maraka | Istok Info Pult',
+
+  description:
+    'Oko 950 učenika Osnovne škole „Pale“ i njihovi nastavnici prikupili su oko 11.500 konvertibilnih maraka za srpsku decu na Kosovu i Metohiji u humanitarnoj akciji „Obradujmo vršnjake na Kosovu i Metohiji“. Prema navodima RTRS-a i Srne, reč je o najvećoj pojedinačnoj donaciji jedne škole u dosadašnjem toku akcije, koju je podržalo 70 osnovnih i srednjih škola iz Republike Srpske.',
+
+  image:
+    '/static/images/os-pale-za-vrsnjake-na-kosovu-i-metohiji.jpg',
+
+  publishedAt: '2026-12-03',
+
+  author: 'Istok Info Pult',
+},
 'jedan-pogled-iz-srpske-na-predsednicke-izbore-u-srbiji': {
   slug: 'jedan-pogled-iz-srpske-na-predsednicke-izbore-u-srbiji',
 

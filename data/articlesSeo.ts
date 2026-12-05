@@ -3,6 +3,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Datum objavljivanja se navodi samo ako je potvrđen iz fajla članka.
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
+'helena-miljkovic-nagrada-za-najbolju-doktorsku-disertaciju': {
+  slug: 'helena-miljkovic-nagrada-za-najbolju-doktorsku-disertaciju',
+
+  title:
+    'Veliko naučno priznanje – Helena Miljković dobitnica nagrade za najbolju doktorsku disertaciju u Lozani | Istok Info Pult',
+
+  description:
+    'Helena Miljković dobitnica je nagrade za najbolju doktorsku disertaciju u oblasti mikrosistema i mikroelektronike za 2026. godinu na Švajcarskom federalnom institutu za tehnologiju u Lozani (EPFL). Njeno nagrađeno istraživanje, sprovedeno pod mentorstvom profesorke Aleksandre Radenović, posvećeno je razvoju naprednih metoda za proučavanje biomolekula i doprinosi razvoju nanotehnologije, molekularne biologije i biomedicinske dijagnostike.',
+
+  image:
+    '/static/images/helena-miljkovic.jpg',
+
+  publishedAt: '2026-12-05',
+
+  author: 'Istok Info Pult',
+},
 'os-pale-za-vrsnjake-na-kosovu-i-metohiji': {
   slug: 'os-pale-za-vrsnjake-na-kosovu-i-metohiji',
 

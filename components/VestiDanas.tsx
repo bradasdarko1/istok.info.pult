@@ -12,6 +12,37 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
   const { t, language, script } = useLanguage()
 
   const danasnjeVesti = [
+
+{
+  href: '/vesti/helena-miljkovic-nagrada-za-najbolju-doktorsku-disertaciju',
+  slug: 'helena-miljkovic-nagrada-za-najbolju-doktorsku-disertaciju',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 05.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 05.12.2026.'
+        : 'Vesti - 05.12.2026.',
+
+  title:
+    language === 'ru'
+      ? 'ВЫСОКОЕ НАУЧНОЕ ПРИЗНАНИЕ — ХЕЛЕНА МИЛЬКОВИЧ УДОСТОЕНА ПРЕМИИ ЗА ЛУЧШУЮ ДОКТОРСКУЮ ДИССЕРТАЦИЮ В ЛОЗАННЕ'
+      : script === 'cyr'
+        ? 'ВЕЛИКО НАУЧНО ПРИЗНАЊЕ – ХЕЛЕНА МИЉКОВИЋ ДОБИТНИЦА НАГРАДЕ ЗА НАЈБОЉУ ДОКТОРСКУ ДИСЕРТАЦИЈУ У ЛОЗАНИ'
+        : 'VELIKO NAUČNO PRIZNANJE – HELENA MILJKOVIĆ DOBITNICA NAGRADE ZA NAJBOLJU DOKTORSKU DISERTACIJU U LOZANI',
+
+  excerpt:
+    language === 'ru'
+      ? 'Хелена Милькович удостоена премии за лучшую докторскую диссертацию в области микросистем и микроэлектроники за 2026 год в Федеральной политехнической школе Лозанны (EPFL). Её исследование, проведённое под научным руководством профессора Александры Раденович, посвящено разработке передовых методов изучения биомолекул и способствует развитию нанотехнологий, молекулярной биологии и биомедицинской диагностики.'
+      : script === 'cyr'
+        ? 'Хелена Миљковић добитница је награде за најбољу докторску дисертацију у области микросистема и микроелектронике за 2026. годину на Швајцарском федералном институту за технологију у Лозани (EPFL). Њено истраживање, спроведено под менторством професорке Александре Раденовић, посвећено је развоју напредних метода за проучавање биомолекула и доприноси развоју нанотехнологије, молекуларне биологије и биомедицинске дијагностике.'
+        : 'Helena Miljković dobitnica je nagrade za najbolju doktorsku disertaciju u oblasti mikrosistema i mikroelektronike za 2026. godinu na Švajcarskom federalnom institutu za tehnologiju u Lozani (EPFL). Njeno istraživanje, sprovedeno pod mentorstvom profesorke Aleksandre Radenović, posvećeno je razvoju naprednih metoda za proučavanje biomolekula i doprinosi razvoju nanotehnologije, molekularne biologije i biomedicinske dijagnostike.',
+
+  image:
+    '/static/images/helena-miljkovic.jpg',
+
+  date: '2026-12-05',
+},
 {
   href: '/vesti/os-pale-za-vrsnjake-na-kosovu-i-metohiji',
   slug: 'os-pale-za-vrsnjake-na-kosovu-i-metohiji',

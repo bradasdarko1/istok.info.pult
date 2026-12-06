@@ -3,6 +3,23 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Datum objavljivanja se navodi samo ako je potvrđen iz fajla članka.
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
+
+'ekskluzivni-intervju-marija-jovovic': {
+  slug: 'ekskluzivni-intervju-marija-jovovic',
+
+  title:
+    'EKSKLUZIVNI intervju sa Marijom Jovović: Povratak srpskog junaka u otadžbinu | Istok Info Pult',
+
+  description:
+    'Ekskluzivan razgovor iz Beograda sa Marijom Jovović, ćerkom Blagoja Jovovića, povodom povratka njegovih posmrtnih ostataka u Srbiju nakon 27 godina. U intervjuu za Istok Info Pult, Marija govori o dolasku kovčega sa telom njenog oca na beogradski aerodrom „Nikola Tesla“, dugogodišnjoj borbi za ispunjenje njegove poslednje želje da počiva u otadžbini, značaju njegovog dela za srpski narod, očuvanju sećanja na žrtve NDH, kao i o predstojećoj sahrani i pozivu građanima da odaju počast srpskom junaku.',
+
+  image:
+    '/static/images/ekskluzivni-intervju-marija-jovovic.jpg',
+
+  publishedAt: '2026-12-06',
+
+  author: 'Istok Info Pult',
+},
 'helena-miljkovic-nagrada-za-najbolju-doktorsku-disertaciju': {
   slug: 'helena-miljkovic-nagrada-za-najbolju-doktorsku-disertaciju',
 

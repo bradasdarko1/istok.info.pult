@@ -4,6 +4,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
 
+'razgovori-u-istoku-007-nenad-lalatovic': {
+  slug: 'razgovori-u-istoku-007-nenad-lalatovic',
+
+  title:
+    'Razgovori u Istoku sa Nenadom Lalatovićem – epizoda 007: Bez dlake na jeziku | Istok Info Pult',
+
+  description:
+    'Ekskluzivni intervju sa poznatim srpskim fudbalskim trenerom Nenadom Lalatovićem u sedmoj epizodi emisije i podkasta „Razgovori u Istoku“. Nenad Lalatović bez dlake na jeziku govori o aktuelnim temama u srpskom i regionalnom fudbalu, svojoj bogatoj igračkoj i trenerskoj karijeri, radu u domaćim i stranim klubovima, odnosima u sportu, radu sa igračima, najvećim utakmicama i pritiscima koje nosi trenerski posao, ali i o važnim životnim lekcijama, porodici i vrednostima kojima se vodi van fudbalskog terena. Pogledajte ekskluzivni intervju na kanalu Istok Info Pult.',
+
+  image:
+    '/static/images/nenad-lalatovic.jpg',
+
+  publishedAt: '2026-12-06',
+
+  author: 'Istok Info Pult',
+},
 'ekskluzivni-intervju-marija-jovovic': {
   slug: 'ekskluzivni-intervju-marija-jovovic',
 

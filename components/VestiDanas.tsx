@@ -13,6 +13,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
 
   const danasnjeVesti = [
 {
+  href: '/vesti/razgovori-u-istoku-007-nenad-lalatovic',
+  slug: 'razgovori-u-istoku-007-nenad-lalatovic',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 06.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 06.12.2026.'
+        : 'Vesti - 06.12.2026.',
+
+  title:
+    language === 'ru'
+      ? 'Разговоры в «Истоке» с Ненадом Лалатовичем — выпуск 007: Без обиняков'
+      : script === 'cyr'
+        ? 'Разговори у Истоку са Ненадом Лалатовићем - епизода 007: Без длаке на језику'
+        : 'Razgovori u Istoku sa Nenadom Lalatovićem - epizoda 007: Bez dlake na jeziku',
+
+  excerpt:
+    language === 'ru'
+      ? 'Гость седьмого выпуска передачи и подкаста «Разговоры в Истоке» — известный сербский футбольный тренер Ненад Лалатович. В эксклюзивном интервью для «Исток Инфо Пулт» он без обиняков говорит об актуальных темах сербского и регионального футбола, своей игровой и тренерской карьере, работе в отечественных и зарубежных клубах, отношениях в спорте и давлении, связанном с профессией тренера, а также о семье, жизненных уроках и ценностях за пределами футбольного поля.'
+      : script === 'cyr'
+        ? 'Гост седме епизоде емисије и подкаста „Разговори у Истоку“ је познати српски фудбалски тренер Ненад Лалатовић. У ексклузивном интервјуу за Исток Инфо Пулт, Лалатовић без длаке на језику говори о актуелним темама у српском и регионалном фудбалу, својој играчкој и тренерској каријери, раду у домаћим и страним клубовима, односима у спорту и притисцима које носи тренерски посао, али и о породици, животним лекцијама и вредностима ван фудбалског терена.'
+        : 'Gost sedme epizode emisije i podkasta „Razgovori u Istoku“ je poznati srpski fudbalski trener Nenad Lalatović. U ekskluzivnom intervjuu za Istok Info Pult, Lalatović bez dlake na jeziku govori o aktuelnim temama u srpskom i regionalnom fudbalu, svojoj igračkoj i trenerskoj karijeri, radu u domaćim i stranim klubovima, odnosima u sportu i pritiscima koje nosi trenerski posao, ali i o porodici, životnim lekcijama i vrednostima van fudbalskog terena.',
+
+  image:
+    '/static/images/nenad-lalatovic.jpg',
+
+  date: '2026-12-06',
+},
+{
   href: '/vesti/ekskluzivni-intervju-marija-jovovic',
   slug: 'ekskluzivni-intervju-marija-jovovic',
 

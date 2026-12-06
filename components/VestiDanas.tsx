@@ -12,7 +12,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
   const { t, language, script } = useLanguage()
 
   const danasnjeVesti = [
+{
+  href: '/vesti/ekskluzivni-intervju-marija-jovovic',
+  slug: 'ekskluzivni-intervju-marija-jovovic',
 
+  category:
+    language === 'ru'
+      ? 'Новости - 06.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 06.12.2026.'
+        : 'Vesti - 06.12.2026.',
+
+  title:
+    language === 'ru'
+      ? 'ЭКСКЛЮЗИВНОЕ интервью с Марией Йовович: Возвращение сербского героя на Родину'
+      : script === 'cyr'
+        ? 'ЕКСКЛУЗИВНИ интервју са Маријом Јововић: Повратак српског јунака у отаџбину'
+        : 'EKSKLUZIVNI intervju sa Marijom Jovović: Povratak srpskog junaka u otadžbinu',
+
+  excerpt:
+    language === 'ru'
+      ? 'Эксклюзивная беседа из Белграда с Марией Йовович, дочерью Благоя Йововича, по случаю возвращения его останков в Сербию спустя 27 лет. В эмоциональном интервью для «Исток Инфо Пулт» Мария рассказывает о многолетней борьбе за исполнение последней воли её отца — покоиться на Родине, о значении его деяния для сербского народа и сохранения памяти о жертвах НГХ, а также о предстоящих похоронах и призыве к гражданам отдать дань уважения сербскому герою.'
+      : script === 'cyr'
+        ? 'Ексклузиван разговор из Београда са Маријом Јововић, ћерком Благоја Јововића, поводом повратка његових посмртних остатака у Србију након 27 година. У емотивном интервјуу за Исток Инфо Пулт, Марија говори о дугогодишњој борби да се испуни последња жеља њеног оца да почива у отаџбини, значају његовог дела за српски народ и сећање на жртве НДХ, као и о предстојећој сахрани и позиву грађанима да одају почаст српском јунаку.'
+        : 'Ekskluzivan razgovor iz Beograda sa Marijom Jovović, ćerkom Blagoja Jovovića, povodom povratka njegovih posmrtnih ostataka u Srbiju nakon 27 godina. U emotivnom intervjuu za Istok Info Pult, Marija govori o dugogodišnjoj borbi da se ispuni poslednja želja njenog oca da počiva u otadžbini, značaju njegovog dela za srpski narod i sećanje na žrtve NDH, kao i o predstojećoj sahrani i pozivu građanima da odaju počast srpskom junaku.',
+
+  image:
+    '/static/images/ekskluzivni-intervju-marija-jovovic.jpg',
+
+  date: '2026-12-06',
+},
 {
   href: '/vesti/helena-miljkovic-nagrada-za-najbolju-doktorsku-disertaciju',
   slug: 'helena-miljkovic-nagrada-za-najbolju-doktorsku-disertaciju',

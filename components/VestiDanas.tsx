@@ -13,6 +13,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
 
   const danasnjeVesti = [
 {
+  href: '/vesti/sahrana-blagoja-jovovica',
+  slug: 'sahrana-blagoja-jovovica',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 07.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 07.12.2026.'
+        : 'Vesti - 07.12.2026.',
+
+  title:
+    language === 'ru'
+      ? 'ПОХОРОНЫ БЛАГОЯ ЙОВОВИЧА — ПРИЗЫВ ПОЧТИТЬ ЕГО ПАМЯТЬ'
+      : script === 'cyr'
+        ? 'САХРАНА БЛАГОЈА ЈОВОВИЋА – ПОЗИВ НА ОДАВАЊЕ ПОСЛЕДЊЕ ПОЧАСТИ'
+        : 'SAHRANA BLAGOJA JOVOVIĆA – POZIV NA ODAVANJE POSLEDNJE POČASTI',
+
+  excerpt:
+    language === 'ru'
+      ? 'Останки Благоя Йововича, которого многие помнят как сербского героя и человека, чьё имя связано с покушением на главу усташского режима Анте Павелича в 1957 году, возвращены на родину. Похороны состоятся в субботу, 12 декабря, в 12:00 на Новом кладбище в Белграде, у храма Святителя Николая. Приглашаем всех желающих отдать ему последние почести.'
+      : script === 'cyr'
+        ? 'Посмртни остаци Благоја Јововића, кога многи памте као српског јунака и човека чије се име везује за атентат на усташког поглавника Анту Павелића 1957. године, враћени су у отаџбину. Сахрана ће бити одржана у суботу, 12. децембра, у 12 часова на Новом гробљу у Београду, код Цркве Светог Николе. Позивамо све грађане да му одају последњу почаст.'
+        : 'Posmrtni ostaci Blagoja Jovovića, koga mnogi pamte kao srpskog junaka i čoveka čije se ime vezuje za atentat na ustaškog poglavnika Antu Pavelića 1957. godine, vraćeni su u otadžbinu. Sahrana će biti održana u subotu, 12. decembra, u 12 časova na Novom groblju u Beogradu, kod Crkve Svetog Nikole. Pozivamo sve građane da mu odaju poslednju počast.',
+
+  image:
+    '/static/images/sahrana-blagoja-jovovica.jpg',
+
+  date: '2026-12-07',
+},
+{
   href: '/vesti/razgovori-u-istoku-007-nenad-lalatovic',
   slug: 'razgovori-u-istoku-007-nenad-lalatovic',
 

@@ -13,6 +13,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
 
   const danasnjeVesti = [
 {
+  href: '/vesti/najava-emisije-sa-miladinom-sevarlicem',
+  slug: 'najava-emisije-sa-miladinom-sevarlicem',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 07.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 07.12.2026.'
+        : 'Vesti - 07.12.2026.',
+
+  title:
+    language === 'ru'
+      ? 'АНОНС — БЕСЕДЫ В «ИСТОКЕ» С ПРОФЕССОРОМ, ДОКТОРОМ НАУК МИЛАДИНОМ ШЕВАРЛИЧЕМ'
+      : script === 'cyr'
+        ? 'НАЈАВА – РАЗГОВОРИ У ИСТОКУ СА ПРОФ. ДР МИЛАДИНОМ ШЕВАРЛИЋЕМ'
+        : 'NAJAVA – RAZGOVORI U ISTOKU SA PROF. DR MILADINOM ŠEVARLIĆEM',
+
+  excerpt:
+    language === 'ru'
+      ? 'Гостем нового выпуска передачи и подкаста «Разговоры в Истоке» стал профессор, доктор наук Миладин Шеварлич. В беседе мы обсуждаем будущее сербского сельского хозяйства, сохранение сербского села, генетически модифицированные продукты (ГМО), производство продуктов питания, экономику и влияние политических решений на развитие сельского хозяйства в Сербии. Премьера состоится во вторник, 8 декабря 2026 года, в 18:00 по сербскому времени (20:00 по московскому времени) на официальном YouTube-канале Istok Info Pult.'
+      : script === 'cyr'
+        ? 'Гост нове епизоде емисије и подкаста „Разговори у Истоку“ је проф. др Миладин Шеварлић. У разговору отварамо питања будућности српске пољопривреде, опстанка српског села, ГМО хране, производње хране, економије и утицаја политичких одлука на развој пољопривреде у Србији. Премијера емисије заказана је за уторак, 8. децембар 2026. године, у 18.00 часова, на званичном YouTube каналу Исток Инфо Пулт.'
+        : 'Gost nove epizode emisije i podkasta „Razgovori u Istoku“ je prof. dr Miladin Ševarlić. U razgovoru otvaramo pitanja budućnosti srpske poljoprivrede, opstanka srpskog sela, GMO hrane, proizvodnje hrane, ekonomije i uticaja političkih odluka na razvoj poljoprivrede u Srbiji. Premijera emisije zakazana je za utorak, 8. decembar 2026. godine, u 18.00 časova, na zvaničnom YouTube kanalu Istok Info Pult.',
+
+  image:
+    '/static/images/najava.jpg',
+
+  date: '2026-12-07',
+},
+{
   href: '/vesti/balkanski-diplomata-most-izmedju-rusije-i-balkana',
   slug: 'balkanski-diplomata-most-izmedju-rusije-i-balkana',
 

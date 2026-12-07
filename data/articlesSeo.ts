@@ -4,6 +4,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
 
+'najava-emisije-sa-miladinom-sevarlicem': {
+  slug: 'najava-emisije-sa-miladinom-sevarlicem',
+
+  title:
+    'Najava – Razgovori u Istoku sa prof. dr Miladinom Ševarlićem | Istok Info Pult',
+
+  description:
+    'Gost nove epizode emisije i podkasta „Razgovori u Istoku“ je prof. dr Miladin Ševarlić. U razgovoru otvaramo pitanja budućnosti srpske poljoprivrede, opstanka srpskog sela, položaja domaćih poljoprivrednih proizvođača, GMO hrane, ekonomije i uticaja političkih odluka na razvoj poljoprivrede u Srbiji. Premijera emisije zakazana je za utorak, 8. decembar 2026. godine, u 18.00 časova, na zvaničnom YouTube kanalu Istok Info Pult.',
+
+  image:
+    '/static/images/najava.jpg',
+
+  publishedAt: '2026-12-07',
+
+  author: 'Istok Info Pult',
+},
 'balkanski-diplomata-most-izmedju-rusije-i-balkana': {
   slug: 'balkanski-diplomata-most-izmedju-rusije-i-balkana',
 

@@ -13,6 +13,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
 
   const danasnjeVesti = [
 {
+  href: '/vesti/balkanski-diplomata-most-izmedju-rusije-i-balkana',
+  slug: 'balkanski-diplomata-most-izmedju-rusije-i-balkana',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 07.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 07.12.2026.'
+        : 'Vesti - 07.12.2026.',
+
+  title:
+    language === 'ru'
+      ? '«БАЛКАНСКИЙ ДИПЛОМАТ» — МОСТ МЕЖДУ РОССИЕЙ И БАЛКАНАМИ'
+      : script === 'cyr'
+        ? 'БАЛКАНСКИ ДИПЛОМАТА – МОСТ ИЗМЕЂУ РУСИЈЕ И БАЛКАНА'
+        : 'BALKANSKI DIPLOMATA – MOST IZMEĐU RUSIJE I BALKANA',
+
+  excerpt:
+    language === 'ru'
+      ? 'Международный журнал «Балканский дипломат», основанный в 2023 году, посвящён развитию дипломатических, деловых, научных и культурных связей между Россией и Балканами. Журнал издаётся на русском, сербском и английском языках. Теперь все желающие смогут ознакомиться с его содержанием в клубе «Исток» по адресу: улица Максима Горького, 2а, Нови-Сад.'
+      : script === 'cyr'
+        ? 'Међународни часопис „Балкански дипломата“, основан 2023. године, посвећен је развоју дипломатских, пословних, научних и културних веза између Русије и Балкана. Часопис се објављује на руском, српском и енглеском језику, а сви заинтересовани имаће прилику да га прочитају у просторијама Исток клуба, на адреси Максима Горког 2а у Новом Саду.'
+        : 'Međunarodni časopis „Balkanski diplomata“, osnovan 2023. godine, posvećen je razvoju diplomatskih, poslovnih, naučnih i kulturnih veza između Rusije i Balkana. Časopis se objavljuje na ruskom, srpskom i engleskom jeziku, a svi zainteresovani imaće priliku da ga pročitaju u prostorijama Istok kluba, na adresi Maksima Gorkog 2a u Novom Sadu.',
+
+  image:
+    '/static/images/balkanski-diplomata.jpg',
+
+  date: '2026-12-07',
+},
+{
   href: '/vesti/sahrana-blagoja-jovovica',
   slug: 'sahrana-blagoja-jovovica',
 

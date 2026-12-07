@@ -4,6 +4,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
 
+'balkanski-diplomata-most-izmedju-rusije-i-balkana': {
+  slug: 'balkanski-diplomata-most-izmedju-rusije-i-balkana',
+
+  title:
+    'Balkanski diplomata – most između Rusije i Balkana | Istok Info Pult',
+
+  description:
+    'Međunarodni časopis „Balkanski diplomata“, osnovan 2023. godine na inicijativu Centra za međunarodnu saradnju „Rusko-balkanski dijalog“ i Rusko-balkanskog centra za poslovnu saradnju i kulturu, posvećen je jačanju diplomatskih, poslovnih, naučnih i kulturnih veza između Rusije i Balkana. Časopis se objavljuje na ruskom, srpskom i engleskom jeziku, a distribuira se u Rusiji, Srbiji, Republici Srpskoj, Severnoj Makedoniji, Bugarskoj i Crnoj Gori. Svi zainteresovani građani imaće priliku da pročitaju časopis u prostorijama Istok kluba, na adresi Maksima Gorkog 2a u Novom Sadu.',
+
+  image:
+    '/static/images/balkanski-diplomata.jpg',
+
+  publishedAt: '2026-12-07',
+
+  author: 'Istok Info Pult',
+},
 'sahrana-blagoja-jovovica': {
   slug: 'sahrana-blagoja-jovovica',
 

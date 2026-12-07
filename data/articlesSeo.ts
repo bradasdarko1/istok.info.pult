@@ -4,6 +4,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
 
+'sahrana-blagoja-jovovica': {
+  slug: 'sahrana-blagoja-jovovica',
+
+  title:
+    'Sahrana Blagoja Jovovića – poziv na odavanje poslednje počasti | Istok Info Pult',
+
+  description:
+    'Posmrtni ostaci Blagoja Jovovića, koga mnogi pamte kao srpskog junaka i čoveka čije se ime vezuje za atentat na ustaškog poglavnika Antu Pavelića 1957. godine, vraćeni su u otadžbinu. Sahrana će biti održana u subotu, 12. decembra 2026. godine, u 12 časova na Novom groblju u Beogradu, kod Crkve Svetog Nikole. Istok Info Pult poziva građane da se okupe i odaju poslednju počast Blagoju Jovoviću.',
+
+  image:
+    '/static/images/sahrana-blagoja-jovovica.jpg',
+
+  publishedAt: '2026-12-07',
+
+  author: 'Istok Info Pult',
+},
 'razgovori-u-istoku-007-nenad-lalatovic': {
   slug: 'razgovori-u-istoku-007-nenad-lalatovic',
 

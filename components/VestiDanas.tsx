@@ -13,6 +13,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
 
   const danasnjeVesti = [
 {
+  href: '/vesti/razgovori-u-istoku-008-miladin-sevarlic',
+  slug: 'razgovori-u-istoku-008-miladin-sevarlic',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 08.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 08.12.2026.'
+        : 'Vesti - 08.12.2026.',
+
+  title:
+    language === 'ru'
+      ? 'Разговоры в «Истоке» с Миладином Шеварличем — выпуск 008: Правда о пище, которую мы едим'
+      : script === 'cyr'
+        ? 'Разговори у Истоку са Миладином Шеварлићем - епизода 008: Истина о храни коју једемо'
+        : 'Razgovori u Istoku sa Miladinom Ševarlićem - epizoda 008: Istina o hrani koju jedemo',
+
+  excerpt:
+    language === 'ru'
+      ? 'Гостем восьмого выпуска передачи и подкаста «Разговоры в Истоке» стал профессор, доктор наук Миладин Шеварлич — агроэкономист, профессор университета на пенсии и бывший депутат Народной скупщины Республики Сербия. В открытой беседе обсуждаем состояние сербского сельского хозяйства, качество продуктов питания, продовольственный суверенитет, ГМО, импорт продовольствия, государственный долг Сербии, сокращение поголовья скота, будущее сербского села, аграрную политику и актуальные общественно-политические вопросы. Смотрите полный выпуск на сайте и официальном YouTube-канале Istok Info Pult.'
+      : script === 'cyr'
+        ? 'Гост осме епизоде емисије и подкаста „Разговори у Истоку“ је проф. др Миладин Шеварлић – агроекономиста, универзитетски професор у пензији и бивши народни посланик. У отвореном разговору анализирамо стање српске пољопривреде, квалитет хране коју свакодневно једемо, прехрамбени суверенитет, ГМО, увоз прехрамбених производа, јавни дуг Србије, уништавање сточног фонда и задругарства, будућност српског села, аграрну политику и актуелна друштвено-политичка питања. Погледајте комплетну епизоду на сајту и званичном YouTube каналу Исток Инфо Пулт.'
+        : 'Gost osme epizode emisije i podkasta „Razgovori u Istoku“ je prof. dr Miladin Ševarlić – agroekonomista, univerzitetski profesor u penziji i bivši narodni poslanik. U otvorenom razgovoru analiziramo stanje srpske poljoprivrede, kvalitet hrane koju svakodnevno jedemo, prehrambeni suverenitet, GMO, uvoz prehrambenih proizvoda, javni dug Srbije, uništavanje stočnog fonda i zadrugarstva, budućnost srpskog sela, agrarnu politiku i aktuelna društveno-politička pitanja. Pogledajte kompletnu epizodu na sajtu i zvaničnom YouTube kanalu Istok Info Pult.',
+
+  image:
+    '/static/images/miladin-sevarlic.jpg',
+
+  date: '2026-12-08',
+},
+{
   href: '/vesti/najava-emisije-sa-miladinom-sevarlicem',
   slug: 'najava-emisije-sa-miladinom-sevarlicem',
 

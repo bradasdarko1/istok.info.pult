@@ -4,6 +4,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
 
+'razgovori-u-istoku-008-miladin-sevarlic': {
+  slug: 'razgovori-u-istoku-008-miladin-sevarlic',
+
+  title:
+    'Razgovori u Istoku sa Miladinom Ševarlićem - epizoda 008: Istina o hrani koju jedemo | Istok Info Pult',
+
+  description:
+    'Gost osme epizode emisije i podkasta „Razgovori u Istoku“ je prof. dr Miladin Ševarlić, agroekonomista, univerzitetski profesor u penziji i bivši narodni poslanik. U otvorenom razgovoru analiziramo stanje srpske poljoprivrede, kvalitet hrane koju svakodnevno jedemo, GMO, uvoz prehrambenih proizvoda, prehrambeni suverenitet, javni dug Srbije, uništavanje stočnog fonda i zadrugarstva, budućnost srpskog sela, agrarnu politiku i aktuelna društveno-politička pitanja. Pogledajte kompletnu epizodu na sajtu i zvaničnom YouTube kanalu Istok Info Pult.',
+
+  image:
+    '/static/images/miladin-sevarlic.jpg',
+
+  publishedAt: '2026-12-08',
+
+  author: 'Istok Info Pult',
+},
 'najava-emisije-sa-miladinom-sevarlicem': {
   slug: 'najava-emisije-sa-miladinom-sevarlicem',
 

@@ -13,6 +13,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
 
   const danasnjeVesti = [
 {
+  href: '/vesti/fijasko-ekumenisticke-avanture-vartolomeja',
+  slug: 'fijasko-ekumenisticke-avanture-vartolomeja',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 09.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 09.12.2026.'
+        : 'Vesti - 09.12.2026.',
+
+  title:
+    language === 'ru'
+      ? 'Фиаско экуменической авантюры Варфоломея'
+      : script === 'cyr'
+        ? 'Фијаско екуменистичке авантуре Вартоломеја'
+        : 'Fijasko ekumenističke avanture Vartolomeja',
+
+  excerpt:
+    language === 'ru'
+      ? 'Текст выступления Дане Чанковича на международной конференции «Каноническое единство и расколы в православном мире», состоявшейся 8 декабря 2026 года в Пресс-центре Союза журналистов Сербии в Белграде. Автор анализирует неудачу инициативы патриарха Варфоломея, украинский церковный раскол, отношения Константинопольского и Московского Патриархатов, вопросы автокефалии, экуменические амбиции Фанара и необходимость созыва Собора Поместных Православных Церквей. Материал опубликован по источнику «Седма сила».'
+      : script === 'cyr'
+        ? 'Текст говора Данета Чанковића на међународној конференцији „Канонско јединство и расколи у православном свету“, одржаној 8. децембра 2026. године у Прес центру Удружења новинара Србије у Београду. Аутор анализира неуспех иницијативе патријарха Вартоломеја, украјински црквени раскол, односе Цариградске и Московске патријаршије, питање аутокефалности, екуменистичке амбиције Фанара и потребу за сазивањем сабора помесних православних Цркава. Текст је пренет са портала Седма сила.'
+        : 'Tekst govora Daneta Čankovića na međunarodnoj konferenciji „Kanonsko jedinstvo i raskoli u pravoslavnom svetu“, održanoj 8. decembra 2026. godine u Pres centru Udruženja novinara Srbije u Beogradu. Autor analizira neuspeh inicijative patrijarha Vartolomeja, ukrajinski crkveni raskol, odnose Carigradske i Moskovske patrijaršije, pitanje autokefalnosti, ekumenističke ambicije Fanara i potrebu za sazivanjem sabora pomesnih pravoslavnih Crkava. Tekst je prenet sa portala Sedma sila.',
+
+  image:
+    '/static/images/fijasko.jpg',
+
+  date: '2026-12-09',
+},
+{
   href: '/vesti/razgovori-u-istoku-008-miladin-sevarlic',
   slug: 'razgovori-u-istoku-008-miladin-sevarlic',
 

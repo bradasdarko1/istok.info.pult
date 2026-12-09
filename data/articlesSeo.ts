@@ -4,6 +4,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
 
+'fijasko-ekumenisticke-avanture-vartolomeja': {
+  slug: 'fijasko-ekumenisticke-avanture-vartolomeja',
+
+  title:
+    'Fijasko ekumenističke avanture Vartolomeja – Dane Čanković | Istok Info Pult',
+
+  description:
+    'Autorski govor Daneta Čankovića sa međunarodne konferencije „Kanonsko jedinstvo i raskoli u pravoslavnom svetu“, održane 8. decembra 2026. godine u Pres centru Udruženja novinara Srbije u Beogradu. Autor analizira neuspeh inicijative patrijarha Vartolomeja, ukrajinski crkveni raskol, odnose Carigradske i Moskovske patrijaršije, pitanje autokefalnosti, ekumenističke ambicije Fanara, odnose sa Rimokatoličkom crkvom i potrebu za sazivanjem sabora pomesnih pravoslavnih Crkava. Tekst je prenet sa portala Sedma sila.',
+
+  image:
+    '/static/images/fijasko.jpg',
+
+  publishedAt: '2026-12-09',
+
+  author: 'Dane Čanković',
+},
 'razgovori-u-istoku-008-miladin-sevarlic': {
   slug: 'razgovori-u-istoku-008-miladin-sevarlic',
 

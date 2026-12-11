@@ -4,6 +4,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
 
+'podsetnik-za-ispovest': {
+  slug: 'podsetnik-za-ispovest',
+
+  title:
+    'Podsetnik za ispovest – pokajanje kao put duhovne obnove | Istok Info Pult',
+
+  description:
+    'U danima Božićnog posta, vremenu molitve, uzdržanja i duhovne pripreme za praznik Rođenja Hristovog, Istok Info Pult donosi „Podsetnik za ispovest“ iz duhovnih listića „Duhovno saće“. Podsetnik je namenjen pravoslavnim vernicima kao pomoć u preispitivanju sopstvene savesti i pripremi za Svetu tajnu ispovesti. Poseban osvrt posvećen je značaju iskrenog pokajanja, praštanja, smirenja, molitve i duhovne obnove. Pogledajte kompletnu galeriju sa četiri stranice podsetnika, uključujući molitvu svakodnevnog ispovedanja grehova, i pripremite se za praznik Rođenja Gospoda Isusa Hrista.',
+
+  image:
+    '/static/images/podsetnik.jpg',
+
+  publishedAt: '2026-12-11',
+
+  author: 'Istok Info Pult',
+},
 '100-godina-od-rodjenja-steve-zigona': {
   slug: '100-godina-od-rodjenja-steve-zigona',
 

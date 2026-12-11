@@ -4,6 +4,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
 
+'100-godina-od-rodjenja-steve-zigona': {
+  slug: '100-godina-od-rodjenja-steve-zigona',
+
+  title:
+    'Vek od rođenja velikana – U Beogradu obeleženo 100 godina od rođenja Steve Žigona | Istok Info Pult',
+
+  description:
+    'U Beogradu je 8. decembra 2026. godine svečano obeležena stogodišnjica rođenja Steve Žigona, velikana srpskog i jugoslovenskog glumišta. Ekipa Istok Info Pulta imala je čast da prisustvuje svečanostima održanim u Muzeju Narodnog pozorišta i Jugoslovenskoj kinoteci. Obeležavanje jubileja obuhvatilo je izložbe posvećene životu i stvaralaštvu Steve Žigona, predstavljanje monografije „Tako je govorio Žigon“ i umetnički program Ivane Žigon. Poseban osvrt posvećen je umetničkom nasleđu Steve Žigona, njegovom doprinosu srpsko-ruskim kulturnim vezama i očuvanju uspomene na velikog umetnika. Pogledajte foto-galeriju sa događaja, dok će video-reportaža uskoro biti dostupna na zvaničnom YouTube kanalu Istok Info Pult.',
+
+  image:
+    '/static/images/stevo-zigon.jpg',
+
+  publishedAt: '2026-12-11',
+
+  author: 'Istok Info Pult',
+},
 'fijasko-ekumenisticke-avanture-vartolomeja': {
   slug: 'fijasko-ekumenisticke-avanture-vartolomeja',
 

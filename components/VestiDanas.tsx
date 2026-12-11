@@ -13,6 +13,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
 
   const danasnjeVesti = [
 {
+  href: '/vesti/podsetnik-za-ispovest',
+  slug: 'podsetnik-za-ispovest',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 11.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 11.12.2026.'
+        : 'Vesti - 11.12.2026.',
+
+  title:
+    language === 'ru'
+      ? 'ПАМЯТКА К ИСПОВЕДИ — ПОКАЯНИЕ КАК ПУТЬ ДУХОВНОГО ОБНОВЛЕНИЯ'
+      : script === 'cyr'
+        ? 'ПОДСЕТНИК ЗА ИСПОВЕСТ – ПОКАЈАЊЕ КАО ПУТ ДУХОВНЕ ОБНОВЕ'
+        : 'PODSETNIK ZA ISPOVEST – POKAJANJE KAO PUT DUHOVNE OBNOVE',
+
+  excerpt:
+    language === 'ru'
+      ? 'В дни Рождественского поста — времени молитвы, воздержания, покаяния и духовной подготовки к празднику Рождества Христова — информационный портал «Исток Инфо Пульт» публикует «Памятку к исповеди» из духовных листков «Духовные соты». Памятка призвана помочь православным верующим в испытании собственной совести и подготовке к Святому Таинству Исповеди. Особое внимание уделяется значению искреннего покаяния, молитвы, прощения, смирения и духовного обновления. Представляем вашему вниманию все четыре страницы памятки, включая молитву ежедневного исповедания грехов.'
+      : script === 'cyr'
+        ? 'У данима Божићног поста, времену молитве, уздржања, покајања и духовне припреме за празник Рођења Христовог, Исток Инфо Пулт доноси „Подсетник за исповест“ из духовних листића „Духовно саће“. Подсетник је намењен православним верницима као помоћ у преиспитивању сопствене савести и припреми за Свету тајну исповести. Посебна пажња посвећена је значају искреног покајања, молитве, праштања, смирења и духовне обнове. Погледајте све четири странице подсетника, укључујући молитву свакодневног исповедања грехова.'
+        : 'U danima Božićnog posta, vremenu molitve, uzdržanja, pokajanja i duhovne pripreme za praznik Rođenja Hristovog, Istok Info Pult donosi „Podsetnik za ispovest“ iz duhovnih listića „Duhovno saće“. Podsetnik je namenjen pravoslavnim vernicima kao pomoć u preispitivanju sopstvene savesti i pripremi za Svetu tajnu ispovesti. Posebna pažnja posvećena je značaju iskrenog pokajanja, molitve, praštanja, smirenja i duhovne obnove. Pogledajte sve četiri stranice podsetnika, uključujući molitvu svakodnevnog ispovedanja grehova.',
+
+  image:
+    '/static/images/podsetnik.jpg',
+
+  date: '2026-12-11',
+},
+{
   href: '/vesti/100-godina-od-rodjenja-steve-zigona',
   slug: '100-godina-od-rodjenja-steve-zigona',
 

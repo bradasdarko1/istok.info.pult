@@ -13,6 +13,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
 
   const danasnjeVesti = [
 {
+  href: '/vesti/100-godina-od-rodjenja-steve-zigona',
+  slug: '100-godina-od-rodjenja-steve-zigona',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 11.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 11.12.2026.'
+        : 'Vesti - 11.12.2026.',
+
+  title:
+    language === 'ru'
+      ? 'ВЕК СО ДНЯ РОЖДЕНИЯ ВЕЛИКОГО АРТИСТА — В БЕЛГРАДЕ ОТМЕТИЛИ 100-ЛЕТИЕ СТЕВО ЖИГОНА'
+      : script === 'cyr'
+        ? 'ВЕК ОД РОЂЕЊА ВЕЛИКАНА – У БЕОГРАДУ ОБЕЛЕЖЕНО 100 ГОДИНА ОД РОЂЕЊА СТЕВЕ ЖИГОНА'
+        : 'VEK OD ROĐENJA VELIKANA – U BEOGRADU OBELEŽENO 100 GODINA OD ROĐENJA STEVE ŽIGONA',
+
+  excerpt:
+    language === 'ru'
+      ? 'Команда информационного портала «Исток Инфо Пульт» имела особую честь присутствовать на торжественных мероприятиях, посвящённых столетию со дня рождения Стево Жигона, состоявшихся 8 декабря 2026 года в Музее Национального театра и Югославской кинотеке в Белграде. Юбилей объединил деятелей искусства и почитателей творческого наследия великого артиста. Особое признание заслуживает Ивана Жигон, сохраняющая память об отце и его вклад в развитие сербско-русских культурных связей. Представляем вашему вниманию фотогалерею с мероприятий. Видеорепортаж скоро будет опубликован на нашем официальном YouTube-канале.'
+      : script === 'cyr'
+        ? 'Екипа Исток Инфо Пулта имала је посебну част да присуствује обележавању стогодишњице рођења Стеве Жигона, одржаном 8. децембра 2026. године у Музеју Народног позоришта и Југословенској кинотеци у Београду. Јубилеј је окупио бројне уметнике и поштоваоце стваралаштва великана српског и југословенског глумишта. Посебно признање заслужује Ивана Жигон, која чува успомену на свог оца и његов допринос српско-руским културним везама. Погледајте фото-галерију са догађаја, док ће видео-репортажа ускоро бити доступна на нашем званичном YouTube каналу.'
+        : 'Ekipa Istok Info Pulta imala je posebnu čast da prisustvuje obeležavanju stogodišnjice rođenja Steve Žigona, održanom 8. decembra 2026. godine u Muzeju Narodnog pozorišta i Jugoslovenskoj kinoteci u Beogradu. Jubilej je okupio brojne umetnike i poštovaoce stvaralaštva velikana srpskog i jugoslovenskog glumišta. Posebno priznanje zaslužuje Ivana Žigon, koja čuva uspomenu na svog oca i njegov doprinos srpsko-ruskim kulturnim vezama. Pogledajte foto-galeriju sa događaja, dok će video-reportaža uskoro biti dostupna na našem zvaničnom YouTube kanalu.',
+
+  image:
+    '/static/images/stevo-zigon.jpg',
+
+  date: '2026-12-11',
+},
+{
   href: '/vesti/fijasko-ekumenisticke-avanture-vartolomeja',
   slug: 'fijasko-ekumenisticke-avanture-vartolomeja',
 

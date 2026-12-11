@@ -13,6 +13,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
 
   const danasnjeVesti = [
 {
+  href: '/vesti/35-godina-od-zlocina-u-paulin-dvoru',
+  slug: '35-godina-od-zlocina-u-paulin-dvoru',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 11.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 11.12.2026.'
+        : 'Vesti - 11.12.2026.',
+
+  title:
+    language === 'ru'
+      ? '35 ЛЕТ СО ДНЯ ПРЕСТУПЛЕНИЯ В ПАУЛИН-ДВОРЕ — ПАМЯТЬ О 19 НЕВИННО ПОГИБШИХ МИРНЫХ ЖИТЕЛЯХ'
+      : script === 'cyr'
+        ? '35 ГОДИНА ОД ЗЛОЧИНА У ПАУЛИН ДВОРУ – СЕЋАЊЕ НА 19 НЕВИНО СТРАДАЛИХ ЦИВИЛА'
+        : '35 GODINA OD ZLOČINA U PAULIN DVORU – SEĆANJE NA 19 NEVINO STRADALIH CIVILA',
+
+  excerpt:
+    language === 'ru'
+      ? 'В этот день, 11 декабря 1991 года, в селе Паулин-Двор близ Осиека было совершено военное преступление против мирного населения, жертвами которого стали 19 невинных мирных жителей — 18 сербов и один венгр. Спустя 35 лет информационный портал «Исток Инфо Пульт» напоминает о трагической судьбе погибших, организованном сокрытии преступления, обнаружении останков жертв и судебных процессах над непосредственными исполнителями. Сохранение исторической памяти, установление всей правды и восстановление справедливости остаются нашим нравственным долгом перед жертвами, их семьями и будущими поколениями. Чтобы не забыть и никогда не допустить повторения подобного.'
+      : script === 'cyr'
+        ? 'На данашњи дан, 11. децембра 1991. године, у селу Паулин Двор код Осијека почињен је ратни злочин над цивилним становништвом, у којем је страдало 19 недужних цивила – 18 Срба и један Мађар. Поводом 35. годишњице злочина, Исток Инфо Пулт подсећа на трагичну судбину страдалих, организовано прикривање злочина, проналазак посмртних остатака жртава и судске процесе против непосредних извршилаца. Очување историјског памћења, утврђивање пуне истине и остваривање правде остају наша морална обавеза према жртвама, њиховим породицама и будућим генерацијама. Да се не заборави и никада не понови.'
+        : 'Na današnji dan, 11. decembra 1991. godine, u selu Paulin Dvor kod Osijeka počinjen je ratni zločin nad civilnim stanovništvom, u kojem je stradalo 19 nedužnih civila – 18 Srba i jedan Mađar. Povodom 35. godišnjice zločina, Istok Info Pult podseća na tragičnu sudbinu stradalih, organizovano prikrivanje zločina, pronalazak posmrtnih ostataka žrtava i sudske procese protiv neposrednih izvršilaca. Očuvanje istorijskog pamćenja, utvrđivanje pune istine i ostvarivanje pravde ostaju naša moralna obaveza prema žrtvama, njihovim porodicama i budućim generacijama. Da se ne zaboravi i nikada ne ponovi.',
+
+  image:
+    '/static/images/paulin-dvor.jpg',
+
+  date: '2026-12-11',
+},
+{
   href: '/vesti/podsetnik-za-ispovest',
   slug: 'podsetnik-za-ispovest',
 

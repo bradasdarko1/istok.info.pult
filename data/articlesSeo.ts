@@ -4,6 +4,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
 
+'35-godina-od-zlocina-u-paulin-dvoru': {
+  slug: '35-godina-od-zlocina-u-paulin-dvoru',
+
+  title:
+    '35 godina od zločina u Paulin Dvoru – sećanje na 19 nevino stradalih civila | Istok Info Pult',
+
+  description:
+    'Na današnji dan, 11. decembra 1991. godine, u selu Paulin Dvor kod Osijeka počinjen je ratni zločin nad civilnim stanovništvom, u kojem je stradalo 19 nedužnih civila – 18 Srba i jedan Mađar. Povodom 35. godišnjice zločina, Istok Info Pult podseća na stradanje nedužnih civila, tragičnu sudbinu njihovih porodica, organizovano prikrivanje zločina, ekshumaciju posmrtnih ostataka i sudske procese protiv neposrednih izvršilaca. Tri i po decenije kasnije, Paulin Dvor ostaje bolno svedočanstvo o stradanju srpskog civilnog stanovništva tokom rata u Hrvatskoj i opomena o značaju očuvanja istorijskog pamćenja, utvrđivanja pune istine, pravde i kulture sećanja. Da se ne zaboravi i nikada ne ponovi.',
+
+  image:
+    '/static/images/paulin-dvor.jpg',
+
+  publishedAt: '2026-12-11',
+
+  author: 'Istok Info Pult',
+},
 'podsetnik-za-ispovest': {
   slug: 'podsetnik-za-ispovest',
 

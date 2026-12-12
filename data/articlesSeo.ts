@@ -4,6 +4,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
 
+'velika-tragedija-kod-obrenovca': {
+  slug: 'velika-tragedija-kod-obrenovca',
+
+  title:
+    'VELIKA TRAGEDIJA KOD OBRENOVCA – NAJMANJE 11 POGINULIH U RAZORNIM EKSPLOZIJAMA U BARIČU | Istok Info Pult',
+
+  description:
+    'Velika tragedija potresla je Srbiju 12. decembra 2026. godine, nakon serije razornih eksplozija u fabrici namenske industrije „Prva iskra – Namenska“ u Bariču kod Obrenovca. Prema podacima navedenim u vesti, najmanje 11 osoba izgubilo je život, dok su 1.642 osobe zatražile medicinsku pomoć. Među stradalima je i vatrogasac-spasilac koji je izgubio život obavljajući svoju dužnost. Eksplozije su izazvale velika oštećenja stambenih i industrijskih objekata, a među povređenima ima i dece. Na teritoriji gradske opštine Obrenovac proglašena je vanredna situacija i doneta odluka o evakuaciji stanovništva Bariča. Na terenu su angažovane vatrogasno-spasilačke jedinice, policija, ekipe Hitne pomoći i druge nadležne službe. Povodom tragedije sazvana je hitna sednica Vlade Republike Srbije i Republičkog štaba za vanredne situacije. Uzrok eksplozija još nije utvrđen. Redakcija Istok Info Pulta izražava najdublje saučešće porodicama nastradalih i želi brz i uspešan oporavak svim povređenima.',
+
+  image:
+    '/static/images/velika-tragedija-kod-obrenovca.jpg',
+
+  publishedAt: '2026-12-12',
+
+  author: 'Istok Info Pult',
+},
 '35-godina-od-zlocina-u-paulin-dvoru': {
   slug: '35-godina-od-zlocina-u-paulin-dvoru',
 

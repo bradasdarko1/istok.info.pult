@@ -13,6 +13,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
 
   const danasnjeVesti = [
 {
+  href: '/vesti/velika-tragedija-kod-obrenovca',
+  slug: 'velika-tragedija-kod-obrenovca',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 12.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 12.12.2026.'
+        : 'Vesti - 12.12.2026.',
+
+  title:
+    language === 'ru'
+      ? 'ТРАГЕДИЯ ПОД ОБРЕНОВАЦЕМ — НЕ МЕНЕЕ 11 ЧЕЛОВЕК ПОГИБЛИ В РЕЗУЛЬТАТЕ МОЩНЫХ ВЗРЫВОВ В БАРИЧЕ'
+      : script === 'cyr'
+        ? 'ВЕЛИКА ТРАГЕДИЈА КОД ОБРЕНОВЦА – НАЈМАЊЕ 11 ПОГИНУЛИХ У РАЗОРНИМ ЕКСПЛОЗИЈАМА У БАРИЧУ'
+        : 'VELIKA TRAGEDIJA KOD OBRENOVCA – NAJMANJE 11 POGINULIH U RAZORNIM EKSPLOZIJAMA U BARIČU',
+
+  excerpt:
+    language === 'ru'
+      ? 'Сербию потрясла страшная трагедия после серии мощных взрывов на предприятии оборонной промышленности «Прва Искра — Наменска» в Бариче под Обреновацем. Согласно данным, приведённым в публикации, не менее 11 человек погибли, а 1 642 человека обратились за медицинской помощью. Среди погибших — пожарный-спасатель, отдавший жизнь при исполнении служебного долга. Взрывы привели к серьёзным повреждениям жилых домов и промышленных объектов. На территории Обреноваца объявлен режим чрезвычайной ситуации и принято решение об эвакуации жителей Барича. Спасательные подразделения продолжают обследование повреждённых зданий. Причины взрывов пока не установлены. Редакция «Исток Инфо Пульт» выражает глубочайшие соболезнования семьям погибших и желает скорейшего выздоровления всем пострадавшим.'
+      : script === 'cyr'
+        ? 'Србију је потресла велика трагедија након серије разорних експлозија у фабрици наменске индустрије „Прва искра – Наменска“ у Баричу код Обреновца. Према подацима наведеним у вести, најмање 11 особа изгубило је живот, док су 1.642 особе затражиле медицинску помоћ. Међу страдалима је и ватрогасац-спасилац који је изгубио живот обављајући своју дужност. Експлозије су изазвале велика оштећења стамбених и индустријских објеката. На територији Обреновца проглашена је ванредна ситуација и донета одлука о евакуацији становништва Барича. Спасилачке екипе настављају претрагу оштећених објеката, док узрок експлозија још није утврђен. Редакција Исток Инфо Пулта изражава најдубље саучешће породицама настрадалих и жели брз и успешан опоравак свим повређенима.'
+        : 'Srbiju je potresla velika tragedija nakon serije razornih eksplozija u fabrici namenske industrije „Prva iskra – Namenska“ u Bariču kod Obrenovca. Prema podacima navedenim u vesti, najmanje 11 osoba izgubilo je život, dok su 1.642 osobe zatražile medicinsku pomoć. Među stradalima je i vatrogasac-spasilac koji je izgubio život obavljajući svoju dužnost. Eksplozije su izazvale velika oštećenja stambenih i industrijskih objekata. Na teritoriji Obrenovca proglašena je vanredna situacija i doneta odluka o evakuaciji stanovništva Bariča. Spasilačke ekipe nastavljaju pretragu oštećenih objekata, dok uzrok eksplozija još nije utvrđen. Redakcija Istok Info Pulta izražava najdublje saučešće porodicama nastradalih i želi brz i uspešan oporavak svim povređenima.',
+
+  image:
+    '/static/images/velika-tragedija-kod-obrenovca.jpg',
+
+  date: '2026-12-12',
+},
+{
   href: '/vesti/35-godina-od-zlocina-u-paulin-dvoru',
   slug: '35-godina-od-zlocina-u-paulin-dvoru',
 

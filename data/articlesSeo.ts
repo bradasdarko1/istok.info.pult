@@ -4,6 +4,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
 
+'heroj-koji-je-dao-zivot-za-druge': {
+  slug: 'heroj-koji-je-dao-zivot-za-druge',
+
+  title:
+    'HEROJ KOJI JE DAO ŽIVOT ZA DRUGE – VATROGASAC VLADIMIR GARIĆ STRADAO U BARIČU | Istok Info Pult',
+
+  description:
+    'Tragedija koja je 12. decembra 2026. godine pogodila Barič kod Obrenovca odnela je život vatrogasca-spasioca Vladimira Garića, rođenog 1985. godine, pripadnika Sektora za vanredne situacije Ministarstva unutrašnjih poslova Republike Srbije. Vladimir je izgubio život obavljajući svoju dužnost tokom intervencije nakon razornih eksplozija u fabrici namenske industrije „Prva iskra“ u Bariču. Njegovu pogibiju potvrdio je načelnik Sektora za vanredne situacije Luka Čaušić. Tokom gašenja požara povređeno je još pet vatrogasaca. Ime Vladimira Garića ostaće simbol hrabrosti, nesebičnosti, požrtvovanosti i predanosti dužnosti. Njegova žrtva podseća na veličinu poziva vatrogasaca-spasilaca koji svakodnevno rizikuju sopstvene živote kako bi zaštitili druge. Redakcija Istok Info Pulta izražava najiskrenije saučešće porodici, prijateljima i kolegama stradalog vatrogasca, kao i porodicama svih nastradalih u tragediji kod Obrenovca. Vladimire, neka ti je večna slava i hvala!',
+
+  image:
+    '/static/images/vladimir-garic.jpg',
+
+  publishedAt: '2026-12-12',
+
+  author: 'Istok Info Pult',
+},
 'velika-tragedija-kod-obrenovca': {
   slug: 'velika-tragedija-kod-obrenovca',
 

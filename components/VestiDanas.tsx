@@ -13,6 +13,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
 
   const danasnjeVesti = [
 {
+  href: '/vesti/heroj-koji-je-dao-zivot-za-druge',
+  slug: 'heroj-koji-je-dao-zivot-za-druge',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 12.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 12.12.2026.'
+        : 'Vesti - 12.12.2026.',
+
+  title:
+    language === 'ru'
+      ? 'ГЕРОЙ, ОТДАВШИЙ ЖИЗНЬ РАДИ ДРУГИХ, — В БАРИЧЕ ПОГИБ ПОЖАРНЫЙ ВЛАДИМИР ГАРИЧ'
+      : script === 'cyr'
+        ? 'ХЕРОЈ КОЈИ ЈЕ ДАО ЖИВОТ ЗА ДРУГЕ – ВАТРОГАСАЦ ВЛАДИМИР ГАРИЋ СТРАДАО У БАРИЧУ'
+        : 'HEROJ KOJI JE DAO ŽIVOT ZA DRUGE – VATROGASAC VLADIMIR GARIĆ STRADAO U BARIČU',
+
+  excerpt:
+    language === 'ru'
+      ? 'Трагедия в Бариче близ Обреноваца унесла жизнь пожарного-спасателя Владимира Гарича, 1985 года рождения, сотрудника Сектора по чрезвычайным ситуациям МВД Республики Сербия. Владимир погиб при исполнении служебного долга во время ликвидации пожара на предприятии оборонной промышленности «Прва искра». Его имя навсегда останется символом мужества, самоотверженности и преданности своему долгу. Сегодня Сербия потеряла одного из своих героев. Редакция «Исток Инфо Пульт» выражает глубочайшие соболезнования семье, друзьям и коллегам погибшего пожарного. Владимир, вечная тебе слава и благодарность!'
+      : script === 'cyr'
+        ? 'Трагедија у Баричу код Обреновца однела је живот ватрогасца-спасиоца Владимира Гарића, рођеног 1985. године, припадника Сектора за ванредне ситуације Министарства унутрашњих послова Републике Србије. Владимир је изгубио живот обављајући своју дужност током гашења пожара у фабрици наменске индустрије „Прва искра“. Његово име остаће симбол храбрости, несебичности, пожртвованости и преданости дужности. Србија је данас изгубила једног од својих хероја. Редакција Исток Инфо Пулта изражава најискреније саучешће породици, пријатељима и колегама страдалог ватрогасца. Владимире, нека ти је вечна слава и хвала!'
+        : 'Tragedija u Bariču kod Obrenovca odnela je život vatrogasca-spasioca Vladimira Garića, rođenog 1985. godine, pripadnika Sektora za vanredne situacije Ministarstva unutrašnjih poslova Republike Srbije. Vladimir je izgubio život obavljajući svoju dužnost tokom gašenja požara u fabrici namenske industrije „Prva iskra“. Njegovo ime ostaće simbol hrabrosti, nesebičnosti, požrtvovanosti i predanosti dužnosti. Srbija je danas izgubila jednog od svojih heroja. Redakcija Istok Info Pulta izražava najiskrenije saučešće porodici, prijateljima i kolegama stradalog vatrogasca. Vladimire, neka ti je večna slava i hvala!',
+
+  image:
+    '/static/images/vladimir-garic.jpg',
+
+  date: '2026-12-12',
+},
+{
   href: '/vesti/velika-tragedija-kod-obrenovca',
   slug: 'velika-tragedija-kod-obrenovca',
 

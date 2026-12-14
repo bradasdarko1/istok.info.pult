@@ -13,6 +13,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
 
   const danasnjeVesti = [
 {
+  href: '/vesti/razgovori-u-istoku-009-zeljko-curovic',
+  slug: 'razgovori-u-istoku-009-zeljko-curovic',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 14.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 14.12.2026.'
+        : 'Vesti - 14.12.2026.',
+
+  title:
+    language === 'ru'
+      ? 'Разговоры в «Истоке» с Желько Чуровичем — выпуск 009: Правда о сербской идентичности в Черногории'
+      : script === 'cyr'
+        ? 'Разговори у Истоку са Жељком Чуровићем - епизода 009: Истина о српском идентитету у Црној Гори'
+        : 'Razgovori u Istoku sa Željkom Čurovićem - epizoda 009: Istina o srpskom identitetu u Crnoj Gori',
+
+  excerpt:
+    language === 'ru'
+      ? 'Гостем девятого выпуска передачи «Разговоры в Истоке» на канале «Исток Инфо Пулт» стал Желько Чурович — народный гусляр, писатель и председатель Союза сербов родом из Черногории в Белграде. В открытой и содержательной беседе Желько Чурович рассказывает о своём детстве в Черногории, первом знакомстве с гуслями и роли гуслей и Сербской православной церкви в сохранении сербского народа на протяжении веков. Он вспоминает возрождение публичного обряда сожжения бадняка в Биело-Поле в 1988 году, политическую борьбу в девяностые годы и давление, из-за которого в 2003 году он вместе с семьёй переехал в Белград. Особая часть передачи посвящена деятельности Союза сербов родом из Черногории, защите сербской национальной идентичности, языка, письменности и веры, документальным фильмам и 110-летию Мойковацкой битвы, а также историческим событиям 1918 и 1948 годов, наследию Негоша и судьбе его заветной часовни на горе Ловчен.'
+      : script === 'cyr'
+        ? 'У 9. епизоди емисије „Разговори у Истоку“ на каналу Исток Инфо Пулт, наш гост је Жељко Чуровић – народни гуслар, књижевник и председник Савеза Срба пореклом из Црне Горе у Београду. У отвореном и садржајном разговору, Жељко Чуровић говори о свом одрастању у Црној Гори, првом сусрету са гуслама и улози коју су гусле и Српска православна црква имале у очувању српског народа кроз векове. Присећа се обнове јавног налагања бадњака у Бијелом Пољу 1988. године, политичке борбе током деведесетих и притисака због којих је 2003. године са породицом дошао у Београд. Посебан део емисије посвећен је раду Савеза Срба пореклом из Црне Горе на заштити српског националног идентитета, језика, писма и вере, документарним филмовима и обележавању 110 година Мојковачке битке, као и историјским темама – догађајима из 1918. и 1948. године, Његошевом наслеђу и судбини Његошеве заветне капеле на Ловћену.'
+        : 'U 9. epizodi emisije „Razgovori u Istoku“ na kanalu Istok Info Pult, naš gost je Željko Čurović – narodni guslar, književnik i predsednik Saveza Srba poreklom iz Crne Gore u Beogradu. U otvorenom i sadržajnom razgovoru, Željko Čurović govori o svom odrastanju u Crnoj Gori, prvom susretu sa guslama i ulozi koju su gusle i Srpska pravoslavna crkva imale u očuvanju srpskog naroda kroz vekove. Priseća se obnove javnog nalaganja badnjaka u Bijelom Polju 1988. godine, političke borbe tokom devedesetih i pritisaka zbog kojih je 2003. godine sa porodicom došao u Beograd. Poseban deo emisije posvećen je radu Saveza Srba poreklom iz Crne Gore na zaštiti srpskog nacionalnog identiteta, jezika, pisma i vere, dokumentarnim filmovima i obeležavanju 110 godina Mojkovačke bitke, kao i istorijskim temama – događajima iz 1918. i 1948. godine, Njegoševom nasleđu i sudbini Njegoševe zavetne kapele na Lovćenu.',
+
+  image:
+    '/static/images/zeljko-curovic.jpg',
+
+  date: '2026-12-14',
+},
+{
   href: '/vesti/duhovni-razgovor-sa-ocem-simeonom-krsna-slava',
   slug: 'duhovni-razgovor-sa-ocem-simeonom-krsna-slava',
 

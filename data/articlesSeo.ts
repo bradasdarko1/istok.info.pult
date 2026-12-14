@@ -4,6 +4,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
 
+'duhovni-razgovor-sa-ocem-simeonom-krsna-slava': {
+  slug: 'duhovni-razgovor-sa-ocem-simeonom-krsna-slava',
+
+  title:
+    'Duhovni razgovor sa ocem Simeonom Rukumijskim: Sve o krsnoj slavi i pripremi | Istok Info Pult',
+
+  description:
+    'U novom duhovnom razgovoru na kanalu Istok Info Pult, otac Simeon Rukumijski govori o nastanku krsne slave (krsnog imena), njenom dubokom duhovnom značaju i pravilnom obeležavanju u pravoslavnom domu. Otac Simeon detaljno objašnjava pripremu slavske ikone, kandila, sveće od čistog pčelinjeg voska, osvećenje slavske vodice, mešenje i ukrašavanje slavskog kolača, pripremu žita (panaije) i vina, kao i razliku između posne i mrsne slave, posebno tokom Božićnog posta. Poseban akcenat stavljen je na duhovnu pripremu koja traje tokom cele godine, molitvu, čitanje kanona i akatista, ulogu domaćina koji dvori slavu i očuvanje mira i dostojanstva za slavskom trpezom. U razgovoru je predstavljena i Slavarica, narodni običaj lomljenja slavskog kolača i dizanja slave bez sveštenika u udaljenim krajevima, kao i svedočanstvo o veri srpskog domaćina koji je slavio Svetog arhangela Mihaila. Saznajte sve o krsnoj slavi, njenoj suštini, značaju i očuvanju srpske pravoslavne tradicije.',
+
+  image:
+    '/static/images/krsna-slava.jpg',
+
+  publishedAt: '2026-12-11',
+
+  author: 'Istok Info Pult',
+},
 'heroj-koji-je-dao-zivot-za-druge': {
   slug: 'heroj-koji-je-dao-zivot-za-druge',
 
@@ -36,6 +52,7 @@ export const articlesSeo: Record<string, ArticleSeoData> = {
 
   author: 'Istok Info Pult',
 },
+
 '35-godina-od-zlocina-u-paulin-dvoru': {
   slug: '35-godina-od-zlocina-u-paulin-dvoru',
 

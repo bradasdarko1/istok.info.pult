@@ -13,6 +13,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
 
   const danasnjeVesti = [
 {
+  href: '/vesti/duhovni-razgovor-sa-ocem-simeonom-krsna-slava',
+  slug: 'duhovni-razgovor-sa-ocem-simeonom-krsna-slava',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 11.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 11.12.2026.'
+        : 'Vesti - 11.12.2026.',
+
+  title:
+    language === 'ru'
+      ? 'ДУХОВНАЯ БЕСЕДА С ОТЦОМ СИМЕОНОМ РУКУМИЙСКИМ: ВСЁ О КРЕСТНОЙ СЛАВЕ И ПОДГОТОВКЕ К НЕЙ'
+      : script === 'cyr'
+        ? 'ДУХОВНИ РАЗГОВОР СА ОЦЕМ СИМЕОНОМ РУКУМИЈСКИМ: СВЕ О КРСНОЈ СЛАВИ И ПРИПРЕМИ'
+        : 'DUHOVNI RAZGOVOR SA OCEM SIMEONOM RUKUMIJSKIM: SVE O KRSNOJ SLAVI I PRIPREMI',
+
+  excerpt:
+    language === 'ru'
+      ? 'В новой духовной беседе на канале «Исток Инфо Пульт» отец Симеон Рукумийский рассказывает о происхождении крестной славы — сербской православной традиции почитания небесного покровителя семьи, её глубоком духовном значении и правильном праздновании. Отец Симеон подробно объясняет, как подготовить праздничную икону, лампаду, свечу из чистого пчелиного воска, славский хлеб, коливо и вино, а также раскрывает различия между постной и скоромной славой, особенно в период Рождественского поста. Особое внимание уделяется духовной подготовке на протяжении всего года, молитве, чтению канонов и акафистов, роли хозяина дома и сохранению мира и достоинства за праздничным столом. В беседе также представлена «Славарица» — народная традиция преломления славского хлеба и совершения славского обряда в отсутствие священника в отдалённых краях, а также рассказ о вере сербского хозяина дома, почитавшего святого Архангела Михаила.'
+      : script === 'cyr'
+        ? 'У новом духовном разговору на каналу Исток Инфо Пулт, отац Симеон Рукумијски говори о настанку крсне славе, њеном дубоком духовном значењу и правилном обележавању у православном дому. Отац Симеон детаљно објашњава припрему славске иконе, кандила, свеће од чистог пчелињег воска, освећење славске водице, мешење и украшавање славског колача, припрему жита и вина, као и разлику између посне и мрсне славе, посебно у периоду Божићног поста. Посебан акценат стављен је на духовну припрему током целе године, молитву, читање канона и акатиста, улогу домаћина и очување мира и достојанства за славском трпезом. У разговору је представљена и „Славарица“ – народни обичај ломљења славског колача и дизања славе без свештеника у удаљеним крајевима, уз причу о вери српског домаћина који је славио Светог архангела Михаила.'
+        : 'U novom duhovnom razgovoru na kanalu Istok Info Pult, otac Simeon Rukumijski govori o nastanku krsne slave, njenom dubokom duhovnom značenju i pravilnom obeležavanju u pravoslavnom domu. Otac Simeon detaljno objašnjava pripremu slavske ikone, kandila, sveće od čistog pčelinjeg voska, osvećenje slavske vodice, mešenje i ukrašavanje slavskog kolača, pripremu žita i vina, kao i razliku između posne i mrsne slave, posebno u periodu Božićnog posta. Poseban akcenat stavljen je na duhovnu pripremu tokom cele godine, molitvu, čitanje kanona i akatista, ulogu domaćina i očuvanje mira i dostojanstva za slavskom trpezom. U razgovoru je predstavljena i „Slavarica“ – narodni običaj lomljenja slavskog kolača i dizanja slave bez sveštenika u udaljenim krajevima, uz priču o veri srpskog domaćina koji je slavio Svetog arhangela Mihaila.',
+
+  image:
+    '/static/images/krsna-slava.jpg',
+
+  date: '2026-12-11',
+},
+{
   href: '/vesti/heroj-koji-je-dao-zivot-za-druge',
   slug: 'heroj-koji-je-dao-zivot-za-druge',
 

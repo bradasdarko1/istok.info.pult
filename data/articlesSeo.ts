@@ -4,6 +4,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
 
+'razgovori-u-istoku-009-zeljko-curovic': {
+  slug: 'razgovori-u-istoku-009-zeljko-curovic',
+
+  title:
+    'Razgovori u Istoku sa Željkom Čurovićem - epizoda 009: Istina o srpskom identitetu u Crnoj Gori | Istok Info Pult',
+
+  description:
+    'U devetoj epizodi emisije „Razgovori u Istoku“ na kanalu Istok Info Pult, gost je Željko Čurović – narodni guslar, književnik i predsednik Saveza Srba poreklom iz Crne Gore u Beogradu. U otvorenom i sadržajnom razgovoru, Željko Čurović govori o svom odrastanju u Crnoj Gori, prvom susretu sa guslama, ulozi gusala i Srpske pravoslavne crkve u očuvanju srpskog nacionalnog identiteta, obnovi javnog nalaganja badnjaka u Bijelom Polju 1988. godine, političkoj borbi tokom devedesetih i pritiscima zbog kojih je 2003. godine sa porodicom došao u Beograd. Poseban deo emisije posvećen je radu Saveza Srba poreklom iz Crne Gore, zaštiti srpskog nacionalnog identiteta, srpskog jezika, ćiriličnog pisma, pravoslavne vere i istorijskog pamćenja, dokumentarnim filmovima i obeležavanju 110 godina Mojkovačke bitke. U razgovoru su obrađene i značajne istorijske teme, događaji iz 1918. i 1948. godine, Njegoševo duhovno i književno nasleđe, kao i sudbina Njegoševe zavetne kapele na Lovćenu. Pogledajte razgovor o položaju Srba u Crnoj Gori, očuvanju srpske tradicije, kulture, vere i nacionalnog identiteta.',
+
+  image:
+    '/static/images/zeljko-curovic.jpg',
+
+  publishedAt: '2026-12-14',
+
+  author: 'Istok Info Pult',
+},
 'duhovni-razgovor-sa-ocem-simeonom-krsna-slava': {
   slug: 'duhovni-razgovor-sa-ocem-simeonom-krsna-slava',
 

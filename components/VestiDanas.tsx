@@ -13,6 +13,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
 
   const danasnjeVesti = [
 {
+  href: '/vesti/da-li-monstruoznost-ima-granicu',
+  slug: 'da-li-monstruoznost-ima-granicu',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 21.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 21.12.2026.'
+        : 'Vesti - 21.12.2026.',
+
+  title:
+    language === 'ru'
+      ? 'Есть ли предел чудовищной жестокости!?'
+      : script === 'cyr'
+        ? 'Да ли монструозност има границу!?'
+        : 'Da li monstruoznost ima granicu!?',
+
+  excerpt:
+    language === 'ru'
+      ? 'Авторский комментарий Милана Петровича: безумный план европейских лидеров искусственно продлить выдуманную войну, чтобы пострадало как можно больше народов и чтобы нанести новый удар по православию. Анализ предполагаемой стенограммы, подлинность которой не подтверждена независимыми источниками.'
+      : script === 'cyr'
+        ? 'Ауторски коментар Милана Петровића: болесни план европских лидера да вештачки продужи измишљени рат како би што више народа страдало, како би учинили нови напад на православље. Анализа наводног стенограма чија аутентичност није независно потврђена.'
+        : 'Autorski komentar Milana Petrovića: bolesni plan evropskih lidera da veštački produži izmišljeni rat kako bi što više naroda stradalo, kako bi učinili novi napad na pravoslavlje. Analiza navodnog stenograma čija autentičnost nije nezavisno potvrđena.',
+
+  image:
+    '/static/images/da-li-monstruoznost-ima-granicu.jpg',
+
+  date: '2026-12-21',
+},
+{
   href: '/vesti/razgovori-u-istoku-009-zeljko-curovic',
   slug: 'razgovori-u-istoku-009-zeljko-curovic',
 

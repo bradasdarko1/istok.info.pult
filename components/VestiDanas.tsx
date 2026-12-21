@@ -13,6 +13,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
 
   const danasnjeVesti = [
 {
+  href: '/vesti/rusija-ocekuje-poziv-za-ucesce-u-istrazi-u-baricu',
+  slug: 'rusija-ocekuje-poziv-za-ucesce-u-istrazi-u-baricu',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 21.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 21.12.2026.'
+        : 'Vesti - 21.12.2026.',
+
+  title:
+    language === 'ru'
+      ? 'РОССИЙСКАЯ КОМАНДА ВХОДИТ В ЭКСПЕРТНУЮ ГРУППУ ПО РАССЕЧЕНИЮ ТРАГЕДИИ В БАРИЧЕ'
+      : script === 'cyr'
+        ? 'РУСКИ ТИМ У ЕКСПЕРТСКОМ ТИМУ ЗА УТВРЂИВАЊЕ ТРАГЕДИЈЕ У БАРИЧУ'
+        : 'RUSKI TIM U EKSPERTSKOM TIMU ZA UTVRĐIVANJE TRAGEDIJE U BARIČU',
+
+  excerpt:
+    language === 'ru'
+      ? 'Министр экономического развития России Максим Решетников заявил, что Москва рассчитывает на объективное расследование трагедии в Бариче. В случае привлечения представителей третьих стран Россия ожидает приглашения к участию в расследовании и готова предложить меры помощи Сербии.'
+      : script === 'cyr'
+        ? 'Руски министар економског развоја Максим Решетњиков изјавио је да Москва очекује објективну истрагу трагедије у Баричу. Уколико у истрагу буду укључени представници трећих земаља, Русија очекује позив за учешће и спремна је да предложи мере помоћи Србији.'
+        : 'Ruski ministar ekonomskog razvoja Maksim Rešetnjikov izjavio je da Moskva očekuje objektivnu istragu tragedije u Bariču. Ukoliko u istragu budu uključeni predstavnici trećih zemalja, Rusija očekuje poziv za učešće i spremna je da predloži mere pomoći Srbiji.',
+
+  image:
+    '/static/images/rusija-ocekuje-poziv-za-ucesce-u-istrazi-u-baricu.jpg',
+
+  date: '2026-12-21',
+},
+{
   href: '/vesti/baric-izmedju-beograda-i-moskve',
   slug: 'baric-izmedju-beograda-i-moskve',
 

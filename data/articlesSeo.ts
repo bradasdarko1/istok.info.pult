@@ -4,6 +4,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
 
+'rusija-ocekuje-poziv-za-ucesce-u-istrazi-u-baricu': {
+  slug: 'rusija-ocekuje-poziv-za-ucesce-u-istrazi-u-baricu',
+
+  title:
+    'RUSKI TIM U EKSPERTSKOM TIMU ZA UTVRĐIVANJE TRAGEDIJE U BARIČU | Istok Info Pult',
+
+  description:
+    'Ruski ministar ekonomskog razvoja Maksim Rešetnjikov izjavio je da Moskva očekuje objektivnu istragu koja će utvrditi sve okolnosti eksplozija u fabrici „Prva iskra“ u Bariču. Ukoliko u istragu budu uključeni predstavnici trećih zemalja, Rusija očekuje poziv za učešće svojih predstavnika. Ruska delegacija takođe je spremna da predloži konkretne mere pomoći Srbiji u otklanjanju posledica tragedije.',
+
+  image:
+    '/static/images/rusija-ocekuje-poziv-za-ucesce-u-istrazi-u-baricu.jpg',
+
+  publishedAt: '2026-12-21',
+
+  author: 'Istok Info Pult',
+},
 'baric-izmedju-beograda-i-moskve': {
   slug: 'baric-izmedju-beograda-i-moskve',
 

@@ -4,6 +4,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
 
+'da-li-monstruoznost-ima-granicu': {
+  slug: 'da-li-monstruoznost-ima-granicu',
+
+  title:
+    'Da li monstruoznost ima granicu!? | Istok Info Pult',
+
+  description:
+    'Autorski komentar Milana Petrovića povodom navodnog, nezavisno nepotvrđenog stenograma razgovora Emanuela Makrona i Endija Bernema. Tekst razmatra navode o produžavanju rata u Ukrajini do 2029. godine, odnosima Evrope i Rusije, položaju Kalinjingrada i Krima, kao i opasnostima od direktnog vojnog sukoba i posledicama po budućnost Evrope. Autor iznosi i svoj stav o ugrožavanju pravoslavlja i evropske civilizacije.',
+
+  image:
+    '/static/images/da-li-monstruoznost-ima-granicu.jpg',
+
+  publishedAt: '2026-12-21',
+
+  author: 'Milan Petrović',
+},
 'razgovori-u-istoku-009-zeljko-curovic': {
   slug: 'razgovori-u-istoku-009-zeljko-curovic',
 

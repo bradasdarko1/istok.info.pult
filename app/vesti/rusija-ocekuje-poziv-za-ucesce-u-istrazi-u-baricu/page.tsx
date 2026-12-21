@@ -44,7 +44,7 @@ function latinToCyrillic(text: string) {
 
 const srLatin = {
   category: 'Vesti',
-  title: 'RUSIJA OČEKUJE POZIV ZA UČEŠĆE U MEĐUNARODNOJ ISTRAZI U BARIČU',
+  title: 'RUSKI TIM U EKSPERTSKOM TIMU ZA UTVRĐIVANJE TRAGEDIJE U BARIČU',
   date: 'Objavljeno: 21. decembar 2026.',
   lead: 'Rusija očekuje da će biti sprovedena objektivna istraga koja će utvrditi sve okolnosti eksplozija u fabrici „Prva iskra“ u Bariču, izjavio je ruski ministar ekonomskog razvoja Maksim Rešetnjikov.',
   paragraphs: [
@@ -58,7 +58,7 @@ const srLatin = {
 
 const ruText = {
   category: 'Новости',
-  title: 'РОССИЯ РАССЧИТЫВАЕТ ПОЛУЧИТЬ ПРИГЛАШЕНИЕ К УЧАСТИЮ В МЕЖДУНАРОДНОМ РАССЛЕДОВАНИИ В БАРИЧЕ',
+  title: 'РОССИЙСКАЯ КОМАНДА ВХОДИТ В ЭКСПЕРТНУЮ ГРУППУ ПО РАССЕЧЕНИЮ ТРАГЕДИИ В БАРИЧЕ',
   date: 'Опубликовано: 21 декабря 2026 г.',
   lead: 'Россия рассчитывает на проведение объективного расследования, которое позволит установить все обстоятельства взрывов на заводе «Прва искра» в Бариче, заявил министр экономического развития Российской Федерации Максим Решетников.',
   paragraphs: [

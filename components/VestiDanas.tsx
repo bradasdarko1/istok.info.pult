@@ -25,10 +25,10 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
 
   title:
     language === 'ru'
-      ? 'РОССИЯ РАССЧИТЫВАЕТ ПОЛУЧИТЬ ПРИГЛАШЕНИЕ К УЧАСТИЮ В МЕЖДУНАРОДНОМ РАССЛЕДОВАНИИ В БАРИЧЕ'
+      ? 'РОССИЙСКАЯ КОМАНДА ВХОДИТ В ЭКСПЕРТНУЮ ГРУППУ ПО РАССЕЧЕНИЮ ТРАГЕДИИ В БАРИЧЕ'
       : script === 'cyr'
-        ? 'РУСИЈА ОЧЕКУЈЕ ПОЗИВ ЗА УЧЕШЋЕ У МЕЂУНАРОДНОЈ ИСТРАЗИ У БАРИЧУ'
-        : 'RUSIJA OČEKUJE POZIV ZA UČEŠĆE U MEĐUNARODNOJ ISTRAZI U BARIČU',
+        ? 'РУСКИ ТИМ У ЕКСПЕРТСКОМ ТИМУ ЗА УТВРЂИВАЊЕ ТРАГЕДИЈЕ У БАРИЧУ'
+        : 'RUSKI TIM U EKSPERTSKOM TIMU ZA UTVRĐIVANJE TRAGEDIJE U BARIČU',
 
   excerpt:
     language === 'ru'

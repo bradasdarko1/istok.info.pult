@@ -9,7 +9,7 @@ const IMAGE_PATH = '/static/images/rusija-ocekuje-poziv-za-ucesce-u-istrazi-u-ba
 const IMAGE_URL = `${SITE_URL}${IMAGE_PATH}`
 
 const HEADLINE =
-  'RUSIJA OČEKUJE POZIV ZA UČEŠĆE U MEĐUNARODNOJ ISTRAZI U BARIČU'
+  'RUSKI TIM U EKSPERTSKOM TIMU ZA UTVRĐIVANJE TRAGEDIJE U BARIČU'
 
 const IMAGE_ALT =
   'Ilustracija tragedije u Bariču sa industrijskim kompleksom u plamenu i zastavom Ruske Federacije'

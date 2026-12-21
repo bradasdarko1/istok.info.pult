@@ -4,6 +4,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
 
+'baric-izmedju-beograda-i-moskve': {
+  slug: 'baric-izmedju-beograda-i-moskve',
+
+  title:
+    'Kome odgovara da Barič postane kamen spoticanja između Beograda i Moskve? | Istok Info Pult',
+
+  description:
+    'Tekst zasnovan na analizi Milana Petrovića o tragediji u fabrici „Prva iskra“ u Bariču, medijskim spekulacijama o navodnoj umešanosti Ruske Federacije, političkim okolnostima u Srbiji i mogućim posledicama po odnose Beograda i Moskve. Istok Info Pult ukazuje na značaj nezavisne istrage zasnovane na činjenicama i dokazima, bez političkih pritisaka i preuranjenih zaključaka.',
+
+  image:
+    '/static/images/baric-beograd-moskva.jpg',
+
+  publishedAt: '2026-12-21',
+
+  author: 'Istok Info Pult',
+},
 'da-li-monstruoznost-ima-granicu': {
   slug: 'da-li-monstruoznost-ima-granicu',
 

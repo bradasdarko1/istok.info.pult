@@ -13,6 +13,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
 
   const danasnjeVesti = [
 {
+  href: '/vesti/baric-izmedju-beograda-i-moskve',
+  slug: 'baric-izmedju-beograda-i-moskve',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 21.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 21.12.2026.'
+        : 'Vesti - 21.12.2026.',
+
+  title:
+    language === 'ru'
+      ? 'КОМУ ВЫГОДНО, ЧТОБЫ БАРИЧ СТАЛ КАМНЕМ ПРЕТКНОВЕНИЯ МЕЖДУ БЕЛГРАДОМ И МОСКВОЙ?'
+      : script === 'cyr'
+        ? 'КОМЕ ОДГОВАРА ДА БАРИЧ ПОСТАНЕ КАМЕН СПОТИЦАЊА ИЗМЕЂУ БЕОГРАДА И МОСКВЕ?'
+        : 'KOME ODGOVARA DA BARIČ POSTANE KAMEN SPOTICANJA IZMEĐU BEOGRADA I MOSKVE?',
+
+  excerpt:
+    language === 'ru'
+      ? 'Пока Сербия скорбит по погибшим в Бариче, в СМИ уже появляются спекуляции о предполагаемой причастности России. На основе анализа Милана Петровича рассматривается политический контекст трагедии и вопрос о том, кому могло бы быть выгодно ухудшение отношений между Белградом и Москвой.'
+      : script === 'cyr'
+        ? 'Док Србија тугује за страдалима у Баричу, у медијима се већ појављују спекулације о наводној умешаности Русије. На основу анализе Милана Петровића разматрамо политички контекст трагедије и постављамо питање коме би одговарало нарушавање односа Београда и Москве.'
+        : 'Dok Srbija tuguje za stradalima u Bariču, u medijima se već pojavljuju spekulacije o navodnoj umešanosti Rusije. Na osnovu analize Milana Petrovića razmatramo politički kontekst tragedije i postavljamo pitanje kome bi odgovaralo narušavanje odnosa Beograda i Moskve.',
+
+  image:
+    '/static/images/baric-beograd-moskva.jpg',
+
+  date: '2026-12-21',
+},
+{
   href: '/vesti/da-li-monstruoznost-ima-granicu',
   slug: 'da-li-monstruoznost-ima-granicu',
 

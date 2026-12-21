@@ -80,7 +80,7 @@ const srLatin: ArticleContent = {
   title: 'Da li monstruoznost ima granicu!?',
   date: 'Objavljeno: 21. decembar 2026.',
   sourceLabel: 'Izvor:',
-  photoCredit: 'Foto: AI ilustracija – Istok Info Pult',
+  photoCredit: '',
   note: 'Napomena redakcije: Autentičnost stenograma o kojem je reč nije nezavisno potvrđena. Tekst predstavlja autorski komentar i analizu navoda iz objavljenog dokumenta.',
   lead: 'Bolesni plan evropskih lidera da veštački produži izmišljeni rat kako bi što više naroda stradalo, kako bi učinili novi napad na pravoslavlje.',
   imageAlt: 'AI ilustracija geopolitičkih tenzija između Evrope i Rusije',

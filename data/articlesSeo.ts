@@ -4,6 +4,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
 
+'dane-cankovic-ratni-veterani': {
+  slug: 'dane-cankovic-ratni-veterani',
+
+  title:
+    'Dane Čanković: Odgovornost ratnih veterana ne prestaje u miru | Istok Info Pult',
+
+  description:
+    'Dane Čanković govorio je o ulozi ratnih veterana u miru, očuvanju moralnih vrednosti, odgovornosti prema budućim generacijama i sprečavanju novih sukoba na Balkanu. Govor je održan 21. decembra 2026. godine na skupu „Srpski ratnik – juče, danas, sutra“, u Arhivu grada Novog Sada.',
+
+  image:
+    '/static/images/dane-cankovic-veterani.jpg',
+
+  publishedAt: '2026-12-28',
+
+  author: 'Istok Info Pult',
+},
 'rusija-ocekuje-poziv-za-ucesce-u-istrazi-u-baricu': {
   slug: 'rusija-ocekuje-poziv-za-ucesce-u-istrazi-u-baricu',
 

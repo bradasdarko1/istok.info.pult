@@ -13,6 +13,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
 
   const danasnjeVesti = [
 {
+  href: '/vesti/dane-cankovic-ratni-veterani',
+  slug: 'dane-cankovic-ratni-veterani',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 28.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 28.12.2026.'
+        : 'Vesti - 28.12.2026.',
+
+  title:
+    language === 'ru'
+      ? 'ДАНЕ ЧАНКОВИЧ: ОТВЕТСТВЕННОСТЬ ВЕТЕРАНОВ ВОЙНЫ СОХРАНЯЕТСЯ И В МИРНОЕ ВРЕМЯ'
+      : script === 'cyr'
+        ? 'ДАНЕ ЧАНКОВИЋ: ОДГОВОРНОСТ РАТНИХ ВЕТЕРАНА НЕ ПРЕСТАЈЕ У МИРУ'
+        : 'DANE ČANKOVIĆ: ODGOVORNOST RATNIH VETERANA NE PRESTAJE U MIRU',
+
+  excerpt:
+    language === 'ru'
+      ? 'На встрече «Сербский воин — вчера, сегодня, завтра», состоявшейся в Нови-Саде, Дане Чанкович рассказал о роли ветеранов войны в мирное время, сохранении нравственных ценностей, ответственности перед будущими поколениями и предотвращении новых конфликтов на Балканах.'
+      : script === 'cyr'
+        ? 'На скупу „Српски ратник – јуче, данас, сутра“, одржаном у Новом Саду, Дане Чанковић говорио је о улози ратних ветерана у миру, очувању моралних вредности, одговорности према будућим генерацијама и спречавању нових сукоба на Балкану.'
+        : 'Na skupu „Srpski ratnik – juče, danas, sutra“, održanom u Novom Sadu, Dane Čanković govorio je o ulozi ratnih veterana u miru, očuvanju moralnih vrednosti, odgovornosti prema budućim generacijama i sprečavanju novih sukoba na Balkanu.',
+
+  image:
+    '/static/images/dane-cankovic-veterani.jpg',
+
+  date: '2026-12-28',
+},
+{
   href: '/vesti/rusija-ocekuje-poziv-za-ucesce-u-istrazi-u-baricu',
   slug: 'rusija-ocekuje-poziv-za-ucesce-u-istrazi-u-baricu',
 

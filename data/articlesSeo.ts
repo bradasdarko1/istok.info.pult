@@ -4,6 +4,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
 
+'razgovori-u-istoku-010-miodrag-jevtic': {
+  slug: 'razgovori-u-istoku-010-miodrag-jevtic',
+
+  title:
+    'Razgovori u Istoku sa Miodragom Jevtićem - epizoda 010: Šta se zaista dogodilo u Bariču? | Istok Info Pult',
+
+  description:
+    'U desetoj epizodi emisije „Razgovori u Istoku“, gost Istok Info Pulta je Miodrag Jevtić. Tema razgovora su događaji u Bariču, otvorena pitanja i nastojanje da se rasvetli šta se zaista dogodilo.',
+
+  image:
+    '/static/images/miodrag-jevtic.jpg',
+
+  publishedAt: '2026-12-30',
+
+  author: 'Istok Info Pult',
+},
 'dane-cankovic-ratni-veterani': {
   slug: 'dane-cankovic-ratni-veterani',
 

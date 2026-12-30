@@ -13,6 +13,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
 
   const danasnjeVesti = [
 {
+  href: '/vesti/razgovori-u-istoku-010-miodrag-jevtic',
+  slug: 'razgovori-u-istoku-010-miodrag-jevtic',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 30.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 30.12.2026.'
+        : 'Vesti - 30.12.2026.',
+
+  title:
+    language === 'ru'
+      ? 'РАЗГОВОРЫ В «ИСТОКЕ» С МИОДРАГОМ ЕВТИЧЕМ — ВЫПУСК 010: ЧТО НА САМОМ ДЕЛЕ ПРОИЗОШЛО В БАРИЧЕ?'
+      : script === 'cyr'
+        ? 'РАЗГОВОРИ У ИСТОКУ СА МИОДРАГОМ ЈЕВТИЋЕМ - ЕПИЗОДА 010: ШТА СЕ ЗАИСТА ДОГОДИЛО У БАРИЧУ?'
+        : 'RAZGOVORI U ISTOKU SA MIODRAGOM JEVTIĆEM - EPIZODA 010: ŠTA SE ZAISTA DOGODILO U BARIČU?',
+
+  excerpt:
+    language === 'ru'
+      ? 'Гость юбилейного, десятого выпуска передачи «Разговоры в Истоке» — Миодраг Евтич. В центре беседы — события в Бариче, открытые вопросы и стремление выяснить, что произошло на самом деле.'
+      : script === 'cyr'
+        ? 'Гост јубиларне, десете епизоде емисије „Разговори у Истоку“ је Миодраг Јевтић. У средишту разговора су догађаји у Баричу, отворена питања и настојање да се расветли шта се заиста догодило.'
+        : 'Gost jubilarne, desete epizode emisije „Razgovori u Istoku“ je Miodrag Jevtić. U središtu razgovora su događaji u Bariču, otvorena pitanja i nastojanje da se rasvetli šta se zaista dogodilo.',
+
+  image:
+    '/static/images/miodrag-jevtic.jpg',
+
+  date: '2026-12-30',
+},
+{
   href: '/vesti/dane-cankovic-ratni-veterani',
   slug: 'dane-cankovic-ratni-veterani',
 

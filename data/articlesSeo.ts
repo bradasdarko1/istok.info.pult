@@ -4,6 +4,22 @@ import type { ArticleSeoData } from '@/lib/articleSeo'
 // Proveri AUDIT.csv pre objavljivanja.
 export const articlesSeo: Record<string, ArticleSeoData> = {
 
+'goran-kuzmanovic-tuf': {
+  slug: 'goran-kuzmanovic-tuf',
+
+  title:
+    'Goran Kuzmanović – Tuf: Dao život za 15 saboraca, a njegov bolesni otac danas sedi u mraku | Istok Info Pult',
+
+  description:
+    'Žarko Pavlović govori o herojskoj žrtvi Gorana Kuzmanovića – Tufa, koji je prema svedočenjima spasao živote 15 saboraca, i ukazuje na teške životne uslove njegovog bolesnog oca.',
+
+  image:
+    '/static/images/goran-kuzmanovic-tuf.jpg',
+
+  publishedAt: '2026-12-30',
+
+  author: 'Istok Info Pult',
+},
 'razgovori-u-istoku-010-miodrag-jevtic': {
   slug: 'razgovori-u-istoku-010-miodrag-jevtic',
 

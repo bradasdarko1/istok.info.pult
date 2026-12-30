@@ -13,6 +13,36 @@ export default function VestiDanas({ homepage = false }: VestiDanasProps) {
 
   const danasnjeVesti = [
 {
+  href: '/vesti/goran-kuzmanovic-tuf',
+  slug: 'goran-kuzmanovic-tuf',
+
+  category:
+    language === 'ru'
+      ? 'Новости - 30.12.2026.'
+      : script === 'cyr'
+        ? 'Вести - 30.12.2026.'
+        : 'Vesti - 30.12.2026.',
+
+  title:
+    language === 'ru'
+      ? 'ГОРАН КУЗМАНОВИЧ — ТУФ: ОТДАЛ ЖИЗНЬ ЗА 15 БОЕВЫХ ТОВАРИЩЕЙ, А ЕГО БОЛЬНОЙ ОТЕЦ СЕГОДНЯ СИДИТ В ТЕМНОТЕ'
+      : script === 'cyr'
+        ? 'ГОРАН КУЗМАНОВИЋ – ТУФ: ДАО ЖИВОТ ЗА 15 САБОРАЦА, А ЊЕГОВ БОЛЕСНИ ОТАЦ ДАНАС СЕДИ У МРАКУ'
+        : 'GORAN KUZMANOVIĆ – TUF: DAO ŽIVOT ZA 15 SABORACA, A NJEGOV BOLESNI OTAC DANAS SEDI U MRAKU',
+
+  excerpt:
+    language === 'ru'
+      ? 'Жарко Павлович рассказал о подвиге Горана Кузмановича — Туфа, который, согласно свидетельствам, пожертвовал собой ради спасения 15 боевых товарищей, и обратил внимание на тяжёлые условия жизни его больного отца.'
+      : script === 'cyr'
+        ? 'Жарко Павловић говорио је о херојској жртви Горана Кузмановића – Туфа, који је према сведочењима жртвовао свој живот да би спасао 15 сабораца, указујући на тешке животне услове његовог болесног оца.'
+        : 'Žarko Pavlović govorio je o herojskoj žrtvi Gorana Kuzmanovića – Tufa, koji je prema svedočenjima žrtvovao svoj život da bi spasao 15 saboraca, ukazujući na teške životne uslove njegovog bolesnog oca.',
+
+  image:
+    '/static/images/goran-kuzmanovic-tuf.jpg',
+
+  date: '2026-12-30',
+},
+{
   href: '/vesti/razgovori-u-istoku-010-miodrag-jevtic',
   slug: 'razgovori-u-istoku-010-miodrag-jevtic',
 
